@@ -951,22 +951,22 @@ th {
   margin-block: auto;
 }
 .section details[open] img {
-  animation: appear 0.48s ease both;
+  animation: appear 0.5s ease both;
 }
 @keyframes appear {
   from {
     opacity: 0.25;
-    transform: translateY(7px);
+    transform: translateY(8px);
   }
 }
 @keyframes rise {
   from {
-    opacity: 0.76;
-    transform: translateY(22px);
+    opacity: 0.75;
+    transform: translateY(30px);
   }
 }
 .revealed {
-  animation: rise 0.52s ease-out;
+  animation: rise 0.5s ease-out;
 }
 .tint .button {
   background: var(--blue);
