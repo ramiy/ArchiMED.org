@@ -919,7 +919,6 @@ th {
     100% 2px,
     0;
 }
-.steps [open] summary,
 .section summary:hover {
   color: var(--blue);
 }
