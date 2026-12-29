@@ -394,7 +394,7 @@ a:hover .up {
 }
 .hero:before,
 .intro:before,
-.cta:before {
+.cta.dark:before {
   content: "";
   position: absolute;
   inset: 0;
@@ -946,10 +946,17 @@ th {
 .revealed {
   animation: rise 0.52s ease-out;
 }
-.cta {
+.cta.dark {
   background: radial-gradient(ellipse 75% 190% at 90% 80%, #0c4a7c, transparent), var(--navy);
   isolation: isolate;
   position: relative;
+}
+.cta.tint .button {
+  background: var(--blue);
+  color: white;
+}
+.cta.tint .button:hover {
+  background: var(--ink);
 }
 .cta .wrap {
   display: flex;
