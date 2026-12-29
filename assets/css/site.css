@@ -576,9 +576,8 @@ canvas:active {
   inset-inline: 0;
   text-align: center;
 }
-.controls:has(.toolset[hidden]) {
-  inset-block-start: 50%;
-  transform: translateY(-50%);
+.toolset[inert] {
+  visibility: hidden;
 }
 .toolset {
   display: inline-flex;

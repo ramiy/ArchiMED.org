@@ -177,9 +177,7 @@ function renderer(gl, mesh) {
   gl.enable(gl.DEPTH_TEST);
   gl.enable(gl.CULL_FACE);
   return {
-    draw(yaw, pitch, zoom, view) {
-      const pixelRatio = Math.min(2, devicePixelRatio);
-      const width = Math.min(1600, Math.round(gl.canvas.clientWidth * pixelRatio));
+    draw({ yaw, pitch, zoom, view, width }) {
       if (width !== gl.canvas.width) {
         gl.canvas.width = width;
         gl.canvas.height = Math.round(width * 0.8);
@@ -225,19 +223,73 @@ function renderer(gl, mesh) {
   };
 }
 
-export async function openModel(root) {
-  const canvas = root.querySelector("canvas");
-  const controls = root.querySelector(".toolset");
-  const note = root.querySelector(".model-note");
+async function createRenderer(canvas) {
   const gl = canvas.getContext("webgl", { alpha: true, antialias: true, stencil: true });
   if (!gl?.getContextAttributes()?.stencil) throw Error("WebGL stencil unavailable");
-  const mesh = await geometry();
-  const model = renderer(gl, mesh);
+  return renderer(gl, await geometry());
+}
+
+// The same module runs in the worker and provides the main-thread fallback.
+if (typeof document === "undefined") {
+  let model;
+  self.onmessage = async ({ data }) => {
+    if (data.canvas) {
+      const canvas = data.canvas;
+      async function start() {
+        try {
+          model = await createRenderer(canvas);
+          self.postMessage("ready");
+        } catch {
+          self.postMessage("failed");
+        }
+      }
+      canvas.addEventListener("webglcontextlost", (event) => {
+        event.preventDefault();
+        model?.dispose();
+        model = null;
+        self.postMessage("lost");
+      });
+      canvas.addEventListener("webglcontextrestored", start);
+      await start();
+    } else if (model) {
+      model.draw(data);
+      self.postMessage("drawn");
+    }
+  };
+}
+
+export async function openModel(root) {
+  let canvas = root.querySelector("canvas");
+  const controls = root.querySelector(".toolset");
+  const note = root.querySelector(".model-note");
+  let worker, model;
+  if (canvas.transferControlToOffscreen && typeof Worker !== "undefined") {
+    try {
+      worker = new Worker(import.meta.url, { type: "module" });
+      await new Promise((resolve, reject) => {
+        worker.onerror = reject;
+        worker.onmessage = ({ data }) => data === "ready" ? resolve() : reject();
+        const offscreen = canvas.transferControlToOffscreen();
+        worker.postMessage({ canvas: offscreen }, [offscreen]);
+      });
+    } catch {
+      worker?.terminate();
+      worker = null;
+      // A transferred canvas cannot acquire a main-thread context.
+      const replacement = canvas.cloneNode();
+      canvas.replaceWith(replacement);
+      canvas = replacement;
+    }
+  }
+  if (!worker) model = await createRenderer(canvas);
   const listener = new AbortController();
   const options = { signal: listener.signal };
   const motion = matchMedia("(prefers-reduced-motion: reduce)");
   let yaw, pitch, zoom, layer, frame, drag;
   let visible = true;
+  let width = 0;
+  let drawing = false;
+  let pending = false;
   const names = ["Full jaw", "Teeth only", "Half section"];
   function reset() {
     yaw = -0.92;
@@ -247,9 +299,19 @@ export async function openModel(root) {
   }
   function render() {
     frame = 0;
-    if (!visible || document.hidden) return;
+    if (!visible || document.hidden || !width) return;
+    if (drawing) {
+      pending = true;
+      return;
+    }
     const turn = motion.matches ? 0 : Math.min(0.75, scrollY / 720);
-    model.draw(yaw + turn, pitch, zoom, layer);
+    const state = { yaw: yaw + turn, pitch, zoom, view: layer, width };
+    if (worker) {
+      drawing = true;
+      worker.postMessage(state);
+    } else {
+      model.draw(state);
+    }
   }
   function request() {
     if (!frame && visible) frame = requestAnimationFrame(render);
@@ -266,7 +328,10 @@ export async function openModel(root) {
     visible = entries[0].isIntersecting;
     request();
   });
-  const resize = new ResizeObserver(request);
+  const resize = new ResizeObserver(([entry]) => {
+    width = Math.min(1600, Math.round(entry.contentRect.width * Math.min(2, devicePixelRatio)));
+    request();
+  });
   controls.addEventListener(
     "click",
     (e) => {
@@ -321,35 +386,60 @@ export async function openModel(root) {
     },
     options,
   );
-  canvas.addEventListener(
-    "webglcontextlost",
-    (e) => {
-      e.preventDefault();
-      listener.abort();
-      visibility.disconnect();
-      resize.disconnect();
-      cancelAnimationFrame(frame);
-      model.dispose();
-      controls.hidden = canvas.hidden = true;
-      note.textContent = "3D model paused.";
-      canvas.addEventListener(
-        "webglcontextrestored",
-        () => {
-          openModel(root).catch(() => {
-            root.hidden = true;
-          });
-        },
-        { once: true },
-      );
-    },
-    options,
-  );
+  function pause() {
+    controls.inert = true;
+    note.textContent = "3D model paused.";
+  }
+  function resume() {
+    controls.inert = false;
+    message();
+    request();
+  }
+  if (worker) {
+    worker.onmessage = ({ data }) => {
+      drawing = false;
+      if (data === "lost") {
+        pause();
+      } else if (data === "ready") {
+        resume();
+      } else if (data === "failed") {
+        worker.terminate();
+        root.hidden = true;
+      } else if (pending) {
+        pending = false;
+        request();
+      }
+    };
+  } else {
+    canvas.addEventListener(
+      "webglcontextlost",
+      (e) => {
+        e.preventDefault();
+        listener.abort();
+        visibility.disconnect();
+        resize.disconnect();
+        cancelAnimationFrame(frame);
+        model.dispose();
+        canvas.hidden = true;
+        pause();
+        canvas.addEventListener(
+          "webglcontextrestored",
+          () => {
+            openModel(root).catch(() => {
+              root.hidden = true;
+            });
+          },
+          { once: true },
+        );
+      },
+      options,
+    );
+  }
   window.addEventListener("scroll", request, { passive: true, ...options });
   document.addEventListener("visibilitychange", request, options);
   resize.observe(canvas);
   visibility.observe(root);
-  controls.hidden = canvas.hidden = false;
+  canvas.hidden = false;
   reset();
-  render();
-  message();
+  resume();
 }

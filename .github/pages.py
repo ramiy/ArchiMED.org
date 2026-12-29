@@ -22,7 +22,7 @@ for file in [*Path().glob("*.html"), *Path().glob("*/index.html"), Path("sitemap
     target = output / file
     target.parent.mkdir(exist_ok=True)
     content = file.read_text().replace("https://www.archimed.org", site)
-    content = re.sub(r'(/assets/js/[\w.-]+\.js)"', rf'\1?v={js_version}"', content)
+    content = re.sub(r'(/assets/js/[\w.-]+\.js)(?:\?v=\w+)?"', rf'\1?v={js_version}"', content)
     content = re.sub(r'/assets/css/site\.css(?:\?v=\w+)?"', f'/assets/css/site.css?v={css_version}"', content)
     content = re.sub(r'((?:href|src|srcset)="|, )/(?!/)', rf'\1{prefix}/', content)
     target.write_text(content)

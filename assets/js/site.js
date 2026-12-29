@@ -112,29 +112,31 @@ if ("IntersectionObserver" in window) {
 const scanTarget = viewer || document.querySelector(".intro .viewport");
 if (scanTarget || flow) {
   let busy = false;
+  let scrollDistance = 0;
+  let scanAmount = 0;
   function draw() {
     busy = false;
     if (reduced.matches) {
       scanTarget?.style.removeProperty("--power");
+      scanAmount = 0;
       return;
     }
-    if (scanTarget) {
-      const rect = scanTarget.getBoundingClientRect();
-      const viewport = scanTarget.querySelector(".viewport") || scanTarget;
-      const image = viewport.getBoundingClientRect();
-      const visibleDistance = image.top + scrollY + image.height * 0.13;
-      const scrollDistance = Math.min(rect.height, visibleDistance, document.documentElement.scrollHeight - innerHeight);
-      const amount = scrollDistance > 0 ? Math.min(1, Math.max(0, scrollY / scrollDistance)) : 0;
-      scanTarget.style.setProperty("--scan", 63 - amount * 50 + "%");
-      scanTarget.style.setProperty("--power", Math.sin(amount * Math.PI));
-    }
+    // Read workflow geometry before changing any styles or disclosure states.
+    let step;
     if (flow && automatic && document.body.clientWidth > 760) {
       const y = flow.getBoundingClientRect().top;
       if (y < innerHeight && y > -flow.offsetHeight) {
         const index = Math.min(3, Math.max(0, Math.floor((0.61 - y / innerHeight) * 4.8)));
-        if (!steps[index].open) steps[index].open = true;
+        step = steps[index];
       }
     }
+    const amount = scrollDistance > 0 ? Math.min(1, Math.max(0, scrollY / scrollDistance)) : 0;
+    if (scanTarget && amount !== scanAmount) {
+      scanAmount = amount;
+      scanTarget.style.setProperty("--scan", 63 - amount * 50 + "%");
+      scanTarget.style.setProperty("--power", Math.sin(amount * Math.PI));
+    }
+    if (step && !step.open) step.open = true;
   }
   const schedule = () => {
     if (!busy) requestAnimationFrame(draw);
@@ -142,5 +144,16 @@ if (scanTarget || flow) {
   };
   window.addEventListener("scroll", schedule, { passive: true });
   reduced.addEventListener("change", schedule);
-  draw();
+  if (scanTarget) {
+    const viewport = scanTarget.querySelector(".viewport") || scanTarget;
+    const resize = new ResizeObserver(() => {
+      const image = viewport.getBoundingClientRect();
+      const visibleDistance = image.top + scrollY + image.height * 0.13;
+      scrollDistance = Math.min(scanTarget.offsetHeight, visibleDistance, document.documentElement.scrollHeight - innerHeight);
+      schedule();
+    });
+    resize.observe(scanTarget);
+    resize.observe(document.body);
+  }
+  if (scrollY) schedule();
 }
