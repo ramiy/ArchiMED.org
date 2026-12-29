@@ -83,7 +83,7 @@
   </head>
   <body class="veterinary-imaging">
     <a class="skip" href="#main">Skip to content</a>
-    <header class="mast">
+    <header class="mast" aria-label="ArchiMED">
       <div class="wrap bar">
         <a class="logo" href="/" aria-label="ArchiMED home">
           <img src="/assets/images/mark.svg" alt="" width="40" height="40">
@@ -221,8 +221,8 @@
         </a>
       </div>
     </header>
-    <main id="main" tabindex="-1">
-      <section class="intro dark">
+    <main aria-labelledby="page-title" id="main" tabindex="-1">
+      <section aria-labelledby="page-title" class="intro dark">
         <div class="wrap">
           <nav class="crumb" aria-label="Breadcrumb">
             <a href="/">Home</a>
@@ -232,7 +232,7 @@
           <div class="intro-grid illustrated">
             <div>
               <p class="eyebrow">Solutions</p>
-              <h1>Veterinary imaging</h1>
+              <h1 id="page-title">Veterinary imaging</h1>
               <p class="lead">
                 ArchiMED Suite Vet gives veterinary teams dedicated workflows for intraoral exams and total
                 body radiography.
@@ -288,10 +288,10 @@
         </div>
       </section>
 
-      <section class="section">
+      <section aria-labelledby="two-veterinary-workflows-heading" class="section">
         <div class="wrap">
           <p class="eyebrow">ArchiMED Suite Vet</p>
-          <h2>Two veterinary workflows</h2>
+          <h2 id="two-veterinary-workflows-heading">Two veterinary workflows</h2>
 
           <div class="rows">
             <article>
@@ -351,10 +351,10 @@
         </div>
       </section>
 
-      <section class="section tint">
+      <section aria-labelledby="from-patient-to-image-heading" class="section tint">
         <div class="wrap">
           <p class="eyebrow">In the clinic</p>
-          <h2>From patient to image</h2>
+          <h2 id="from-patient-to-image-heading">From patient to image</h2>
 
           <div class="quick">
             <a href="/resources/#veterinary">
@@ -464,10 +464,10 @@
           </div>
         </div>
       </section>
-      <section class="cta dark">
+      <section aria-labelledby="which-vet-edition-fits-your-practice-heading" class="cta dark">
         <div class="wrap">
           <div>
-            <h2>Which Vet edition fits your practice?</h2>
+            <h2 id="which-vet-edition-fits-your-practice-heading">Which Vet edition fits your practice?</h2>
             <p>
               Tell us about the animals you see, the studies you perform and your current imaging equipment.
             </p>
@@ -493,9 +493,9 @@
       </section>
     </main>
 
-    <footer>
+    <footer aria-label="ArchiMED">
       <div class="wrap">
-        <div class="footlinks">
+        <nav class="footlinks" aria-label="Footer">
           <div>
             <a class="logo" href="/" aria-label="ArchiMED home">
               <img src="/assets/images/mark.svg" alt="" width="40" height="40">
@@ -526,7 +526,7 @@
             <a href="/contact/">Contact us</a>
             <a href="https://api.whatsapp.com/send?phone=393292751057">WhatsApp</a>
           </div>
-        </div>
+        </nav>
         <div class="legal">
           <span>© Digital Imaging S.r.l.</span>
           <a href="/privacy/">Privacy &amp; cookies</a>

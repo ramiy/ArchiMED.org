@@ -76,7 +76,7 @@
   </head>
   <body class="home">
     <a class="skip" href="#main">Skip to content</a>
-    <header class="mast">
+    <header class="mast" aria-label="ArchiMED">
       <div class="wrap bar">
         <a class="logo" href="/" aria-label="ArchiMED home">
           <img src="/assets/images/mark.svg" alt="" width="40" height="40">
@@ -214,13 +214,13 @@
         </a>
       </div>
     </header>
-    <main id="main" tabindex="-1">
-      <section class="hero dark">
+    <main aria-labelledby="page-title" id="main" tabindex="-1">
+      <section aria-labelledby="page-title" class="hero dark">
         <div class="wrap stage">
           <div class="promise">
             <p class="eyebrow">ArchiMED Suite 5</p>
 
-            <h1>
+            <h1 id="page-title">
               Imaging in a
               <br>
               <span>new dimension.</span>
@@ -530,10 +530,10 @@
         </div>
       </div>
 
-      <section class="section flow" id="workflow">
+      <section aria-labelledby="from-acquisition-to-archive-heading" class="section flow" id="workflow">
         <div class="wrap">
           <p class="eyebrow">The workflow</p>
-          <h2>From acquisition to archive</h2>
+          <h2 id="from-acquisition-to-archive-heading">From acquisition to archive</h2>
 
           <div class="workflow">
             <div class="steps">
@@ -634,10 +634,10 @@
         </div>
       </section>
 
-      <section class="section">
+      <section aria-labelledby="imaging-for-your-practice-heading" class="section">
         <div class="wrap">
           <p class="eyebrow">Solutions</p>
-          <h2>Imaging for your practice</h2>
+          <h2 id="imaging-for-your-practice-heading">Imaging for your practice</h2>
 
           <div class="specialties">
             <a href="/dental-imaging/">
@@ -698,10 +698,10 @@
         </div>
       </section>
 
-      <section class="section tint">
+      <section aria-labelledby="learn-at-your-own-pace-heading" class="section tint">
         <div class="wrap">
           <p class="eyebrow">Resources</p>
-          <h2>Learn at your own pace</h2>
+          <h2 id="learn-at-your-own-pace-heading">Learn at your own pace</h2>
 
           <div class="quick">
             <a href="/resources/">
@@ -810,10 +810,10 @@
         </div>
       </section>
 
-      <section class="section columns" id="faq">
+      <section aria-labelledby="frequently-asked-questions-heading" class="section columns" id="faq">
         <div class="wrap">
           <p class="eyebrow">Common questions</p>
-          <h2>Frequently asked questions</h2>
+          <h2 id="frequently-asked-questions-heading">Frequently asked questions</h2>
 
           <div class="answers">
             <details>
@@ -908,10 +908,10 @@
           </div>
         </div>
       </section>
-      <section class="cta dark">
+      <section aria-labelledby="talk-to-our-team-heading" class="cta dark">
         <div class="wrap">
           <div>
-            <h2>Talk to our team</h2>
+            <h2 id="talk-to-our-team-heading">Talk to our team</h2>
             <p>
               Tell us about your practice and the imaging devices you use. We can help you choose an ArchiMED
               configuration.
@@ -938,9 +938,9 @@
       </section>
     </main>
 
-    <footer>
+    <footer aria-label="ArchiMED">
       <div class="wrap">
-        <div class="footlinks">
+        <nav class="footlinks" aria-label="Footer">
           <div>
             <a class="logo" href="/" aria-label="ArchiMED home">
               <img src="/assets/images/mark.svg" alt="" width="40" height="40">
@@ -971,7 +971,7 @@
             <a href="/contact/">Contact us</a>
             <a href="https://api.whatsapp.com/send?phone=393292751057">WhatsApp</a>
           </div>
-        </div>
+        </nav>
         <div class="legal">
           <span>© Digital Imaging S.r.l.</span>
           <a href="/privacy/">Privacy &amp; cookies</a>
@@ -983,7 +983,7 @@
     <dialog aria-label="ArchiMED 3D overview">
       <div class="movie-head">
         <strong>ArchiMED Suite 5 · 3D overview</strong>
-        <form method="dialog">
+        <form method="dialog" aria-label="Video controls">
           <button type="submit" aria-label="Close video">
             <svg
               aria-hidden="true"

@@ -93,7 +93,7 @@
   </head>
   <body class="3d-imaging">
     <a class="skip" href="#main">Skip to content</a>
-    <header class="mast">
+    <header class="mast" aria-label="ArchiMED">
       <div class="wrap bar">
         <a class="logo" href="/" aria-label="ArchiMED home">
           <img src="/assets/images/mark.svg" alt="" width="40" height="40">
@@ -231,8 +231,8 @@
         </a>
       </div>
     </header>
-    <main id="main" tabindex="-1">
-      <section class="intro dark">
+    <main aria-labelledby="page-title" id="main" tabindex="-1">
+      <section aria-labelledby="page-title" class="intro dark">
         <div class="wrap">
           <nav class="crumb" aria-label="Breadcrumb">
             <a href="/">Home</a>
@@ -242,7 +242,7 @@
           <div class="intro-grid illustrated">
             <div>
               <p class="eyebrow">ArchiMED 3D module</p>
-              <h1>3D dental imaging</h1>
+              <h1 id="page-title">3D dental imaging</h1>
               <p class="lead">
                 Import CT or cone beam computed tomography (CBCT) studies and explore a volume from several
                 perspectives. The interactive jaw is an illustration. Watch the overview to see the software
@@ -464,10 +464,10 @@
         </div>
       </section>
 
-      <section class="section">
+      <section aria-labelledby="one-study-linked-views-heading" class="section">
         <div class="wrap">
           <p class="eyebrow">Reconstruction</p>
-          <h2>One study, linked views</h2>
+          <h2 id="one-study-linked-views-heading">One study, linked views</h2>
 
           <div class="showcase">
             <img
@@ -511,10 +511,10 @@
         </div>
       </section>
 
-      <section class="section columns" id="faq">
+      <section aria-labelledby="frequently-asked-questions-heading" class="section columns" id="faq">
         <div class="wrap">
           <p class="eyebrow">Common questions</p>
-          <h2>Frequently asked questions</h2>
+          <h2 id="frequently-asked-questions-heading">Frequently asked questions</h2>
 
           <div class="answers">
             <details>
@@ -601,10 +601,10 @@
           </div>
         </div>
       </section>
-      <section class="cta dark">
+      <section aria-labelledby="talk-to-our-team-heading" class="cta dark">
         <div class="wrap">
           <div>
-            <h2>Talk to our team</h2>
+            <h2 id="talk-to-our-team-heading">Talk to our team</h2>
             <p>
               Tell us about your practice and the imaging devices you use. We can help you choose an ArchiMED
               configuration.
@@ -631,9 +631,9 @@
       </section>
     </main>
 
-    <footer>
+    <footer aria-label="ArchiMED">
       <div class="wrap">
-        <div class="footlinks">
+        <nav class="footlinks" aria-label="Footer">
           <div>
             <a class="logo" href="/" aria-label="ArchiMED home">
               <img src="/assets/images/mark.svg" alt="" width="40" height="40">
@@ -664,7 +664,7 @@
             <a href="/contact/">Contact us</a>
             <a href="https://api.whatsapp.com/send?phone=393292751057">WhatsApp</a>
           </div>
-        </div>
+        </nav>
         <div class="legal">
           <span>© Digital Imaging S.r.l.</span>
           <a href="/privacy/">Privacy &amp; cookies</a>
@@ -676,7 +676,7 @@
     <dialog aria-label="ArchiMED 3D overview">
       <div class="movie-head">
         <strong>ArchiMED Suite 5 · 3D overview</strong>
-        <form method="dialog">
+        <form method="dialog" aria-label="Video controls">
           <button type="submit" aria-label="Close video">
             <svg
               aria-hidden="true"

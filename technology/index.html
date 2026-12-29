@@ -83,7 +83,7 @@
   </head>
   <body class="technology">
     <a class="skip" href="#main">Skip to content</a>
-    <header class="mast">
+    <header class="mast" aria-label="ArchiMED">
       <div class="wrap bar">
         <a class="logo" href="/" aria-label="ArchiMED home">
           <img src="/assets/images/mark.svg" alt="" width="40" height="40">
@@ -221,8 +221,8 @@
         </a>
       </div>
     </header>
-    <main id="main" tabindex="-1">
-      <section class="intro dark">
+    <main aria-labelledby="page-title" id="main" tabindex="-1">
+      <section aria-labelledby="page-title" class="intro dark">
         <div class="wrap">
           <nav class="crumb" aria-label="Breadcrumb">
             <a href="/">Home</a>
@@ -232,7 +232,7 @@
           <div class="intro-grid illustrated">
             <div>
               <p class="eyebrow">Technical reference</p>
-              <h1>Features &amp; technology</h1>
+              <h1 id="page-title">Features &amp; technology</h1>
               <p class="lead">
                 Plan your imaging workflow around the devices, file formats and network services your clinic
                 uses.
@@ -288,10 +288,10 @@
         </div>
       </section>
 
-      <section class="section" id="dicom">
+      <section aria-labelledby="dicom-and-image-exchange-heading" class="section" id="dicom">
         <div class="wrap">
           <p class="eyebrow">Connectivity</p>
-          <h2>DICOM and image exchange</h2>
+          <h2 id="dicom-and-image-exchange-heading">DICOM and image exchange</h2>
 
           <div class="rows">
             <article>
@@ -391,10 +391,10 @@
         </div>
       </section>
 
-      <section class="section tint" id="requirements">
+      <section aria-labelledby="system-requirements-heading" class="section tint" id="requirements">
         <div class="wrap">
           <p class="eyebrow">Workstation planning</p>
-          <h2>System requirements</h2>
+          <h2 id="system-requirements-heading">System requirements</h2>
           <p class="prose">
             The December 2023 Suite 5 manual lists these minimums for general dental use. They are a reference
             for that edition. Confirm current requirements for new hardware, 3D viewing, data storage and
@@ -450,10 +450,10 @@
           </a>
         </div>
       </section>
-      <section class="cta dark">
+      <section aria-labelledby="verify-your-configuration-heading" class="cta dark">
         <div class="wrap">
           <div>
-            <h2>Verify your configuration</h2>
+            <h2 id="verify-your-configuration-heading">Verify your configuration</h2>
             <p>
               Send your device make, model, operating system and ArchiMED version. Please leave out patient
               information.
@@ -480,9 +480,9 @@
       </section>
     </main>
 
-    <footer>
+    <footer aria-label="ArchiMED">
       <div class="wrap">
-        <div class="footlinks">
+        <nav class="footlinks" aria-label="Footer">
           <div>
             <a class="logo" href="/" aria-label="ArchiMED home">
               <img src="/assets/images/mark.svg" alt="" width="40" height="40">
@@ -513,7 +513,7 @@
             <a href="/contact/">Contact us</a>
             <a href="https://api.whatsapp.com/send?phone=393292751057">WhatsApp</a>
           </div>
-        </div>
+        </nav>
         <div class="legal">
           <span>© Digital Imaging S.r.l.</span>
           <a href="/privacy/">Privacy &amp; cookies</a>

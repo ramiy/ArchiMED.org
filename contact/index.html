@@ -83,7 +83,7 @@
   </head>
   <body class="contact-page">
     <a class="skip" href="#main">Skip to content</a>
-    <header class="mast">
+    <header class="mast" aria-label="ArchiMED">
       <div class="wrap bar">
         <a class="logo" href="/" aria-label="ArchiMED home">
           <img src="/assets/images/mark.svg" alt="" width="40" height="40">
@@ -221,8 +221,8 @@
         </a>
       </div>
     </header>
-    <main id="main" tabindex="-1">
-      <section class="intro dark">
+    <main aria-labelledby="page-title" id="main" tabindex="-1">
+      <section aria-labelledby="page-title" class="intro dark">
         <div class="wrap">
           <nav class="crumb" aria-label="Breadcrumb">
             <a href="/">Home</a>
@@ -232,7 +232,7 @@
           <div class="intro-grid illustrated">
             <div>
               <p class="eyebrow">Digital Imaging S.r.l.</p>
-              <h1>Contact us</h1>
+              <h1 id="page-title">Contact us</h1>
               <p class="lead">
                 Tell us which software edition or device you’re asking about. For your privacy, please leave
                 out patient details, clinical images and passwords.
@@ -288,10 +288,10 @@
         </div>
       </section>
 
-      <section class="section">
+      <section aria-labelledby="reach-the-team-heading" class="section">
         <div class="wrap">
           <p class="eyebrow">Contact directory</p>
-          <h2>Reach the team</h2>
+          <h2 id="reach-the-team-heading">Reach the team</h2>
 
           <div class="rows">
             <article>
@@ -378,10 +378,10 @@
         </div>
       </section>
 
-      <section class="section tint">
+      <section aria-labelledby="digital-imaging-s-r-l-heading" class="section tint">
         <div class="wrap">
           <p class="eyebrow">Company details</p>
-          <h2>Digital Imaging S.r.l.</h2>
+          <h2 id="digital-imaging-s-r-l-heading">Digital Imaging S.r.l.</h2>
 
           <div class="quick">
             <a href="mailto:info@digitalimaging.it">
@@ -497,9 +497,9 @@
       </section>
     </main>
 
-    <footer>
+    <footer aria-label="ArchiMED">
       <div class="wrap">
-        <div class="footlinks">
+        <nav class="footlinks" aria-label="Footer">
           <div>
             <a class="logo" href="/" aria-label="ArchiMED home">
               <img src="/assets/images/mark.svg" alt="" width="40" height="40">
@@ -530,7 +530,7 @@
             <a href="/contact/">Contact us</a>
             <a href="https://api.whatsapp.com/send?phone=393292751057">WhatsApp</a>
           </div>
-        </div>
+        </nav>
         <div class="legal">
           <span>© Digital Imaging S.r.l.</span>
           <a href="/privacy/">Privacy &amp; cookies</a>

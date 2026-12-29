@@ -83,7 +83,7 @@
   </head>
   <body class="resources">
     <a class="skip" href="#main">Skip to content</a>
-    <header class="mast">
+    <header class="mast" aria-label="ArchiMED">
       <div class="wrap bar">
         <a class="logo" href="/" aria-label="ArchiMED home">
           <img src="/assets/images/mark.svg" alt="" width="40" height="40">
@@ -221,8 +221,8 @@
         </a>
       </div>
     </header>
-    <main id="main" tabindex="-1">
-      <section class="intro dark">
+    <main aria-labelledby="page-title" id="main" tabindex="-1">
+      <section aria-labelledby="page-title" class="intro dark">
         <div class="wrap">
           <nav class="crumb" aria-label="Breadcrumb">
             <a href="/">Home</a>
@@ -232,7 +232,7 @@
           <div class="intro-grid illustrated">
             <div>
               <p class="eyebrow">Resource library</p>
-              <h1>Manuals &amp; tutorials</h1>
+              <h1 id="page-title">Manuals &amp; tutorials</h1>
               <p class="lead">
                 Find your software edition, open a manual in your language or jump to a video for a specific
                 task.
@@ -288,10 +288,10 @@
         </div>
       </section>
 
-      <section class="section" id="manuals">
+      <section aria-labelledby="user-manuals-heading" class="section" id="manuals">
         <div class="wrap">
           <p class="eyebrow">Downloads</p>
-          <h2>User manuals</h2>
+          <h2 id="user-manuals-heading">User manuals</h2>
           <p>Open a PDF and use the download option in your browser to save a copy.</p>
           <div class="manuals">
             <article>
@@ -527,15 +527,15 @@
         </div>
       </section>
 
-      <section class="section tint" id="tutorials">
+      <section aria-labelledby="video-tutorials-heading" class="section tint" id="tutorials">
         <div class="wrap">
           <p class="eyebrow">Learning library</p>
-          <h2>Video tutorials</h2>
+          <h2 id="video-tutorials-heading">Video tutorials</h2>
           <p>
             Choose a lesson to open the original MP4. For written instructions, see the Suite 5 manual above.
           </p>
 
-          <div class="search" hidden>
+          <div class="search" role="search" aria-label="Video tutorials" hidden>
             <svg
               aria-hidden="true"
               class="icon magnifier"
@@ -1598,10 +1598,10 @@
         </div>
       </section>
 
-      <section class="section columns" id="faq">
+      <section aria-labelledby="frequently-asked-questions-heading" class="section columns" id="faq">
         <div class="wrap">
           <p class="eyebrow">Common questions</p>
-          <h2>Frequently asked questions</h2>
+          <h2 id="frequently-asked-questions-heading">Frequently asked questions</h2>
 
           <div class="answers">
             <details>
@@ -1662,9 +1662,9 @@
       </section>
     </main>
 
-    <footer>
+    <footer aria-label="ArchiMED">
       <div class="wrap">
-        <div class="footlinks">
+        <nav class="footlinks" aria-label="Footer">
           <div>
             <a class="logo" href="/" aria-label="ArchiMED home">
               <img src="/assets/images/mark.svg" alt="" width="40" height="40">
@@ -1695,7 +1695,7 @@
             <a href="/contact/">Contact us</a>
             <a href="https://api.whatsapp.com/send?phone=393292751057">WhatsApp</a>
           </div>
-        </div>
+        </nav>
         <div class="legal">
           <span>© Digital Imaging S.r.l.</span>
           <a href="/privacy/">Privacy &amp; cookies</a>

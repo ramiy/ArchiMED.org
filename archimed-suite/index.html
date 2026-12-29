@@ -93,7 +93,7 @@
   </head>
   <body class="archimed-suite">
     <a class="skip" href="#main">Skip to content</a>
-    <header class="mast">
+    <header class="mast" aria-label="ArchiMED">
       <div class="wrap bar">
         <a class="logo" href="/" aria-label="ArchiMED home">
           <img src="/assets/images/mark.svg" alt="" width="40" height="40">
@@ -231,8 +231,8 @@
         </a>
       </div>
     </header>
-    <main id="main" tabindex="-1">
-      <section class="intro dark">
+    <main aria-labelledby="page-title" id="main" tabindex="-1">
+      <section aria-labelledby="page-title" class="intro dark">
         <div class="wrap">
           <nav class="crumb" aria-label="Breadcrumb">
             <a href="/">Home</a>
@@ -242,7 +242,7 @@
           <div class="intro-grid illustrated">
             <div>
               <p class="eyebrow">Imaging software</p>
-              <h1>ArchiMED Suite 5</h1>
+              <h1 id="page-title">ArchiMED Suite 5</h1>
               <p class="lead">
                 Acquire X-rays, review a 3D study and find earlier exams in a single patient archive. ArchiMED
                 Suite 5 brings these tasks together on your workstation.
@@ -310,10 +310,10 @@
         </div>
       </section>
 
-      <section class="section flow" id="workflow">
+      <section aria-labelledby="from-acquisition-to-archive-heading" class="section flow" id="workflow">
         <div class="wrap">
           <p class="eyebrow">The workflow</p>
-          <h2>From acquisition to archive</h2>
+          <h2 id="from-acquisition-to-archive-heading">From acquisition to archive</h2>
 
           <div class="workflow">
             <div class="steps">
@@ -414,10 +414,10 @@
         </div>
       </section>
 
-      <section class="section tint" id="archive">
+      <section aria-labelledby="one-record-many-exams-heading" class="section tint" id="archive">
         <div class="wrap">
           <p class="eyebrow">Image management</p>
-          <h2>One record, many exams</h2>
+          <h2 id="one-record-many-exams-heading">One record, many exams</h2>
 
           <div class="rows">
             <article>
@@ -507,10 +507,10 @@
         </div>
       </section>
 
-      <section class="section">
+      <section aria-labelledby="imaging-for-your-practice-heading" class="section">
         <div class="wrap">
           <p class="eyebrow">Solutions</p>
-          <h2>Imaging for your practice</h2>
+          <h2 id="imaging-for-your-practice-heading">Imaging for your practice</h2>
 
           <div class="specialties">
             <a href="/dental-imaging/">
@@ -570,10 +570,10 @@
           </div>
         </div>
       </section>
-      <section class="cta dark">
+      <section aria-labelledby="considering-archimed-suite-heading" class="cta dark">
         <div class="wrap">
           <div>
-            <h2>Considering ArchiMED Suite?</h2>
+            <h2 id="considering-archimed-suite-heading">Considering ArchiMED Suite?</h2>
             <p>
               Tell us about your practice and the imaging devices you use. We can help you choose an ArchiMED
               configuration.
@@ -600,9 +600,9 @@
       </section>
     </main>
 
-    <footer>
+    <footer aria-label="ArchiMED">
       <div class="wrap">
-        <div class="footlinks">
+        <nav class="footlinks" aria-label="Footer">
           <div>
             <a class="logo" href="/" aria-label="ArchiMED home">
               <img src="/assets/images/mark.svg" alt="" width="40" height="40">
@@ -633,7 +633,7 @@
             <a href="/contact/">Contact us</a>
             <a href="https://api.whatsapp.com/send?phone=393292751057">WhatsApp</a>
           </div>
-        </div>
+        </nav>
         <div class="legal">
           <span>© Digital Imaging S.r.l.</span>
           <a href="/privacy/">Privacy &amp; cookies</a>
@@ -645,7 +645,7 @@
     <dialog aria-label="ArchiMED 3D overview">
       <div class="movie-head">
         <strong>ArchiMED Suite 5 · 3D overview</strong>
-        <form method="dialog">
+        <form method="dialog" aria-label="Video controls">
           <button type="submit" aria-label="Close video">
             <svg
               aria-hidden="true"

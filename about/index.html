@@ -83,7 +83,7 @@
   </head>
   <body class="about">
     <a class="skip" href="#main">Skip to content</a>
-    <header class="mast">
+    <header class="mast" aria-label="ArchiMED">
       <div class="wrap bar">
         <a class="logo" href="/" aria-label="ArchiMED home">
           <img src="/assets/images/mark.svg" alt="" width="40" height="40">
@@ -221,8 +221,8 @@
         </a>
       </div>
     </header>
-    <main id="main" tabindex="-1">
-      <section class="intro dark">
+    <main aria-labelledby="page-title" id="main" tabindex="-1">
+      <section aria-labelledby="page-title" class="intro dark">
         <div class="wrap">
           <nav class="crumb" aria-label="Breadcrumb">
             <a href="/">Home</a>
@@ -232,7 +232,7 @@
           <div class="intro-grid illustrated">
             <div>
               <p class="eyebrow">About us</p>
-              <h1>Digital Imaging S.r.l.</h1>
+              <h1 id="page-title">Digital Imaging S.r.l.</h1>
               <p class="lead">
                 Based in Nichelino, near Turin, Italy, we develop ArchiMED Suite for dental and veterinary
                 imaging professionals.
@@ -288,10 +288,10 @@
         </div>
       </section>
 
-      <section class="section">
+      <section aria-labelledby="imaging-software-for-clinical-teams-heading" class="section">
         <div class="wrap">
           <p class="eyebrow">Our work</p>
-          <h2>Imaging software for clinical teams</h2>
+          <h2 id="imaging-software-for-clinical-teams-heading">Imaging software for clinical teams</h2>
 
           <div class="rows">
             <article>
@@ -406,10 +406,10 @@
         </div>
       </section>
 
-      <section class="section tint" id="credits">
+      <section aria-labelledby="illustration-model-credits-heading" class="section tint" id="credits">
         <div class="wrap">
           <p class="eyebrow">Acknowledgements</p>
-          <h2>Illustration &amp; model credits</h2>
+          <h2 id="illustration-model-credits-heading">Illustration &amp; model credits</h2>
           <p class="prose">
             The 3D illustration is for education. The interactive geometry comes from
             <a href="https://github.com/organui/teeth-3d/blob/main/docs/MODEL_PROVENANCE.md">
@@ -425,9 +425,9 @@
       </section>
     </main>
 
-    <footer>
+    <footer aria-label="ArchiMED">
       <div class="wrap">
-        <div class="footlinks">
+        <nav class="footlinks" aria-label="Footer">
           <div>
             <a class="logo" href="/" aria-label="ArchiMED home">
               <img src="/assets/images/mark.svg" alt="" width="40" height="40">
@@ -458,7 +458,7 @@
             <a href="/contact/">Contact us</a>
             <a href="https://api.whatsapp.com/send?phone=393292751057">WhatsApp</a>
           </div>
-        </div>
+        </nav>
         <div class="legal">
           <span>© Digital Imaging S.r.l.</span>
           <a href="/privacy/">Privacy &amp; cookies</a>
