@@ -730,7 +730,7 @@ Use divided rows to explain individual tasks and route readers to the relevant r
 - **Title** Website Sitemap | ArchiMED
 - **Description** Browse all ArchiMED product, imaging, resource, support and company pages in a single directory.
 - **H1** Sitemap
-- **Main actions** ArchiMED Suite and 3D imaging
+- **Main actions** Browse all pages
 - **Schema** Organization, WebSite, WebPage, BreadcrumbList
 
 ### Sitemap
@@ -743,6 +743,8 @@ Orient visitors with a single heading, short definition and direct next steps. K
 
 - Browse our software, find a guide or contact Digital Imaging.
 
+**Links** Browse all pages (#all-pages-heading)
+
 ### All pages
 
 Group text links by destination. Keep links underlined and reachable by keyboard.
@@ -753,7 +755,7 @@ Group text links by destination. Keep links underlined and reachable by keyboard
 - Home ArchiMED Suite 3D imaging Features & technology
 - Solutions
 - Dental imaging Veterinary imaging
-- Help
+- Resources & Support
 - Manuals Video tutorials Support
 - Company
 - About us Contact us
