@@ -10,7 +10,8 @@ Map one primary task per URL. Phrases below come from the source manual, tutoria
 | /veterinary-imaging/ | Veterinary teams choosing an edition | veterinary X-ray software, animal intraoral imaging |
 | /3d-imaging/ | Dentists exploring reconstruction | 3D dental imaging, CBCT viewer |
 | /technology/ | Technical staff checking integration | ArchiMED requirements, DICOM compatibility |
-| /resources/ | Existing users finding downloads and lessons | ArchiMED manual, video tutorials |
+| /manuals/ | Users finding PDF documentation | ArchiMED manual, Italian and English guides |
+| /video-tutorials/ | Teams learning software tasks | ArchiMED video tutorials, dental and veterinary imaging lessons |
 | /support/ | Users resolving setup issues | ArchiMED support, licence activation |
 | /about/ | Prospective partners researching the company | Digital Imaging S.r.l., ArchiMED company |
 | /contact/ | Buyers and customers reaching the team | contact ArchiMED, product inquiry |

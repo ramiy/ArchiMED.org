@@ -16,7 +16,7 @@ Tests used temporary QA tools outside the repository. No test runner is required
 ## Repeat after changes
 
 1. Start the README preview. Visit each link in /sitemap/ and open /404.html separately. Check header and footer at phone, tablet and desktop sizes. Check for network and console errors.
-2. Run the keyboard, touch, reduced-motion and WebGL failure checks above. Verify title, language, contrast, H1 and focus visibility with browser accessibility tools. In Resources search and clear a filter, then follow each group jump.
+2. Run the keyboard, touch, reduced-motion and WebGL failure checks above. Verify title, language, contrast, H1 and focus visibility with browser accessibility tools. In Video tutorials search and clear a filter, then follow each group jump.
 3. Inspect the hero and software tour on a throttled connection. Compare Lighthouse against [the baseline](performance.md). Validate XML, HTML, structured data and links after editing.
 4. On staging confirm content types, caching policy, redirects, canonical host, real 404 response and media range support. Test duplicate address handling and confirm each direct file link.
 

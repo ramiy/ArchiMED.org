@@ -75,7 +75,7 @@ Show three direct destinations with descriptive link text and decorative icons. 
 - Technical support
 - Setup and troubleshooting
 
-**Links** User manuals English and Italian PDFs (/resources/) · Video tutorials Step-by-step walkthroughs (/resources/#tutorials) · Technical support Setup and troubleshooting (/support/)
+**Links** User manuals English and Italian PDFs (/manuals/) · Video tutorials Step-by-step walkthroughs (/video-tutorials/) · Technical support Setup and troubleshooting (/support/)
 
 ### Frequently asked questions
 
@@ -212,7 +212,7 @@ Use divided rows to explain individual tasks and route readers to the relevant r
 - 3D reconstruction
 - Open CT or cone beam CT studies in the 3D module. Follow the arch in a reconstructed panoramic view and inspect individual cross sections.
 
-**Links** Image acquisition (PDF) (PDF) · Find FMX tutorials (/resources/#dental) · Measurement tools (PDF) (PDF) · Discover 3D imaging (/3d-imaging/)
+**Links** Image acquisition (PDF) (PDF) · Find FMX tutorials (/video-tutorials/#dental) · Measurement tools (PDF) (PDF) · Discover 3D imaging (/3d-imaging/)
 
 ### Learn at your own pace
 
@@ -227,7 +227,7 @@ Show three direct destinations with descriptive link text and decorative icons. 
 - Technical support
 - Setup and troubleshooting
 
-**Links** User manuals English and Italian PDFs (/resources/) · Video tutorials Step-by-step walkthroughs (/resources/#tutorials) · Technical support Setup and troubleshooting (/support/)
+**Links** User manuals English and Italian PDFs (/manuals/) · Video tutorials Step-by-step walkthroughs (/video-tutorials/) · Technical support Setup and troubleshooting (/support/)
 
 ### Check your dental equipment
 
@@ -255,7 +255,7 @@ Orient visitors with a single heading, short definition and direct next steps. K
 
 - ArchiMED Suite Vet gives veterinary teams dedicated workflows for intraoral exams and total body radiography.
 
-**Links** Discuss your practice (/contact/) · Vet tutorials (/resources/#veterinary)
+**Links** Discuss your practice (/contact/) · Vet tutorials (/video-tutorials/#veterinary)
 
 ### Two veterinary workflows
 
@@ -268,7 +268,7 @@ Use divided rows to explain individual tasks and route readers to the relevant r
 - Vet Total Body
 - Acquire, view and organize radiographs for small and large animals. Use the image filters and measurement tools, including the Norberg–Olsson angle tool for canine hip studies.
 
-**Links** Intraoral tutorials (/resources/#intraoral) · Total body tutorials (/resources/#total-body)
+**Links** Intraoral tutorials (/video-tutorials/#intraoral) · Total body tutorials (/video-tutorials/#total-body)
 
 ### From patient to image
 
@@ -283,7 +283,7 @@ Show three direct destinations with descriptive link text and decorative icons. 
 - Share a view
 - Review image export and print options.
 
-**Links** Find a record Create a patient or search the archive before acquisition. (/resources/#veterinary) · Open the exam Follow the acquisition lesson for your edition. (/resources/#total-body) · Share a view Review image export and print options. (/resources/#intraoral)
+**Links** Find a record Create a patient or search the archive before acquisition. (/video-tutorials/#veterinary) · Open the exam Follow the acquisition lesson for your edition. (/video-tutorials/#total-body) · Share a view Review image export and print options. (/video-tutorials/#intraoral)
 
 ### Which Vet edition fits your practice?
 
@@ -328,7 +328,7 @@ Explain how views relate using a labelled software image and three text steps. P
 - Capture a view
 - Use measurement tools, capture the selected view and export images for review.
 
-**Links** See the 3D lessons (/resources/#module-3d)
+**Links** See the 3D lessons (/video-tutorials/#module-3d)
 
 ### Frequently asked questions
 
@@ -412,25 +412,23 @@ Close with a clear inquiry path on a contrasting navy surface. The action remain
 
 **Links** Contact us (/contact/)
 
-## /resources/
+## /manuals/
 
-- **Title** ArchiMED Manuals & Video Tutorials | Resources
-- **Description** Open the ArchiMED Suite 5 user manual in English or Italian and search video tutorials for dental and veterinary imaging software.
-- **H1** Manuals & tutorials
+- **Title** Manuals | ArchiMED
+- **Description** Download English and Italian PDF manuals for ArchiMED Suite 5, Deep-View, Ardet Imaging, Nical Image Plus and OrisWin DG Suite.
+- **H1** Manuals
 - **Main actions** Browse manuals and Video tutorials
 - **Schema** Organization, WebSite, CollectionPage, BreadcrumbList
 
-### Manuals & tutorials
-
-Orient visitors with a single heading, short definition and direct next steps. Keep all text visible on load. Include the breadcrumb on internal pages.
+### Manuals
 
 **Label** Resource library
 
 **Assets** hero-resources.webp
 
-- Find your software edition, open a manual in your language or jump to a video for a specific task.
+- Choose your software and language to open the user manual in English or Italian. Save a PDF copy for offline reference.
 
-**Links** Browse manuals (#manuals) · Video tutorials (#tutorials)
+**Links** Browse manuals (#manuals) · Video tutorials (/video-tutorials/)
 
 ### User manuals
 
@@ -447,19 +445,50 @@ Pair the edition name with two direct language links. Include product and PDF in
 
 **Links** English · ArchiMED Suite 5 PDF (PDF) · Italiano · ArchiMED Suite 5 PDF (PDF) · English · Deep-View 5 PDF (PDF) · Italiano · Deep-View 5 PDF (PDF) · English · Ardet Imaging 5 PDF (PDF) · Italiano · Ardet Imaging 5 PDF (PDF) · English · Nical Image Plus 5 PDF (PDF) · Italiano · Nical Image Plus 5 PDF (PDF) · English · OrisWin DG Suite 5 PDF (PDF) · Italiano · OrisWin DG Suite 5 PDF (PDF)
 
+### Frequently asked questions
+
+Resolve practical questions with independent native disclosure controls alongside the heading. Support keyboard expansion and visible focus.
+
+**Label** Common questions
+
+- Which manual should I use?
+- Match the name and version in your software to the PDF title. For a new workstation, check the requirements and installation chapter first. Get setup help
+- Where can I download an installer or driver?
+- Contact Digital Imaging with your software version and device model to identify the correct installer or driver. Contact us
+
+**Links** Get setup help (/support/) · Contact us (/contact/)
+
+## /video-tutorials/
+
+- **Title** Video tutorials | ArchiMED
+- **Description** Search 48 ArchiMED video tutorials covering dental imaging, 3D reconstruction, veterinary intraoral exams and total body radiography.
+- **H1** Video tutorials
+- **Main actions** Browse tutorials and Manuals
+- **Schema** Organization, WebSite, CollectionPage, BreadcrumbList
+
 ### Video tutorials
+
+**Label** Resource library
+
+**Assets** hero-video-tutorials.webp
+
+- Explore 48 tutorials for dental and veterinary teams. Find a lesson on image acquisition, 3D views, patient records or printing.
+
+**Links** Browse tutorials (#tutorials) · Manuals (/manuals/)
+
+### Browse lessons
 
 Offer search and topic navigation above the four lesson groups. Announce the filter count, keep the original order and expose all links without scripts.
 
 **Label** Learning library
 
-- Choose a lesson to open the original MP4. For written instructions, see the Suite 5 manual above.
+- Choose a lesson to open the original MP4. For written instructions, see the Suite 5 manual.
 - Dental
 - 3D module
 - Veterinary · Intraoral
 - Veterinary · Total body
 
-**Links** Dental (#dental) · 3D module (#module-3d) · Vet intraoral (#intraoral) · Vet total body (#total-body) · Overview (MP4) · Create or delete a user (MP4) · Forgotten password (MP4) · Language settings (MP4) · Database settings (MP4) · DICOM Print settings (MP4) · Create new patient (MP4) · Search for a patient (MP4) · Copy or move a patient (MP4) · Full Mouth Series Settings (MP4) · Full Mouth Series advanced functions (MP4) · Customizing Full Mouth Series · Part 1 (MP4) · Customizing Full Mouth Series · Part 2 (MP4) · Image calibration (MP4) · Export and import images (MP4) · Print images (MP4) · 3D Overview (MP4) · Create a new 3D arch (MP4) · 3D MPR (MP4) · 3D display modality (MP4) · 3D Measure (MP4) · 3D Images captured (MP4) · 3D Export images (MP4) · Overview (MP4) · Create or delete a user (MP4) · Forgotten password and display registry (MP4) · Select a language (MP4) · Database settings (MP4) · DICOM Print settings (MP4) · Create new patient (MP4) · Search for a patient (MP4) · Copy or move a patient (MP4) · Intraoral acquisition (MP4) · Import and export images (MP4) · Print images (MP4) · Overview (MP4) · Create or delete a user (MP4) · Forgotten password and display registry (MP4) · Select a language (MP4) · Database settings (MP4) · Create new patient (MP4) · DICOM Print settings (MP4) · Search for a patient (MP4) · Copy or move a patient (MP4) · Measure the Norberg–Olsson angle (MP4) · Full Body acquisition (MP4) · Import and export images (MP4) · Print images (MP4)
+**Links** Suite 5 manual (/manuals/) · Dental (#dental) · 3D module (#module-3d) · Vet intraoral (#intraoral) · Vet total body (#total-body) · Overview (MP4) · Create or delete a user (MP4) · Forgotten password (MP4) · Language settings (MP4) · Database settings (MP4) · DICOM Print settings (MP4) · Create new patient (MP4) · Search for a patient (MP4) · Copy or move a patient (MP4) · Full Mouth Series Settings (MP4) · Full Mouth Series advanced functions (MP4) · Customizing Full Mouth Series · Part 1 (MP4) · Customizing Full Mouth Series · Part 2 (MP4) · Image calibration (MP4) · Export and import images (MP4) · Print images (MP4) · 3D Overview (MP4) · Create a new 3D arch (MP4) · 3D MPR (MP4) · 3D display modality (MP4) · 3D Measure (MP4) · 3D Images captured (MP4) · 3D Export images (MP4) · Overview (MP4) · Create or delete a user (MP4) · Forgotten password and display registry (MP4) · Select a language (MP4) · Database settings (MP4) · DICOM Print settings (MP4) · Create new patient (MP4) · Search for a patient (MP4) · Copy or move a patient (MP4) · Intraoral acquisition (MP4) · Import and export images (MP4) · Print images (MP4) · Overview (MP4) · Create or delete a user (MP4) · Forgotten password and display registry (MP4) · Select a language (MP4) · Database settings (MP4) · Create new patient (MP4) · DICOM Print settings (MP4) · Search for a patient (MP4) · Copy or move a patient (MP4) · Measure the Norberg–Olsson angle (MP4) · Full Body acquisition (MP4) · Import and export images (MP4) · Print images (MP4)
 
 ### Frequently asked questions
 
@@ -468,7 +497,7 @@ Resolve practical questions with independent native disclosure controls alongsid
 **Label** Common questions
 
 - Where should I start?
-- Choose Overview under your edition. For a new workstation, check the requirements and installation chapter first. Get setup help
+- Choose Overview under your edition. Then search for a specific task such as printing or importing images. Get setup help
 - Where can I download an installer or driver?
 - Contact Digital Imaging with your software version and device model to identify the correct installer or driver. Contact us
 
@@ -479,7 +508,7 @@ Resolve practical questions with independent native disclosure controls alongsid
 - **Title** ArchiMED Technical Support | Setup & Licensing
 - **Description** Find installation instructions, licensing information and troubleshooting guidance for ArchiMED Suite. Contact Digital Imaging for technical help.
 - **H1** How can we help?
-- **Main actions** Email support and Browse resources
+- **Main actions** Email support and Browse manuals and Video tutorials
 - **Schema** Organization, WebSite, WebPage, BreadcrumbList
 
 ### How can we help?
@@ -492,7 +521,7 @@ Orient visitors with a single heading, short definition and direct next steps. K
 
 - Find setup instructions and troubleshooting steps for ArchiMED Suite, or contact Digital Imaging about your installation.
 
-**Links** Email support (mailto) · Browse resources (/resources/)
+**Links** Email support (mailto) · Browse manuals (/manuals/) · Video tutorials (/video-tutorials/)
 
 ### Set up your workstation
 
@@ -569,7 +598,7 @@ Use divided rows to explain individual tasks and route readers to the relevant r
 - Our office
 - Via Vittorio Alfieri 12/A/B 10042 Nichelino (Turin), Italy
 
-**Links** Explore the technology (/technology/) · Browse the library (/resources/) · Discuss a partnership (mailto) · +39 011 6056962 (tel)
+**Links** Explore the technology (/technology/) · Browse manuals (/manuals/) · Video tutorials (/video-tutorials/) · Discuss a partnership (mailto) · +39 011 6056962 (tel)
 
 ### Illustration & model credits
 
@@ -725,20 +754,20 @@ Group text links by destination. Keep links underlined and reachable by keyboard
 - Solutions
 - Dental imaging Veterinary imaging
 - Help
-- Resources Video tutorials Support
+- Manuals Video tutorials Support
 - Company
 - About us Contact us
 - Website
 - Privacy Policy Accessibility Sitemap
 
-**Links** ArchiMED Suite (/archimed-suite/) · 3D imaging (/3d-imaging/) · Features & technology (/technology/) · Dental imaging (/dental-imaging/) · Veterinary imaging (/veterinary-imaging/) · Resources (/resources/) · Video tutorials (/resources/#tutorials) · Support (/support/) · About us (/about/) · Contact us (/contact/) · Privacy Policy (/privacy/) · Accessibility (/accessibility/) · Sitemap (/sitemap/)
+**Links** ArchiMED Suite (/archimed-suite/) · 3D imaging (/3d-imaging/) · Features & technology (/technology/) · Dental imaging (/dental-imaging/) · Veterinary imaging (/veterinary-imaging/) · Manuals (/manuals/) · Video tutorials (/video-tutorials/) · Support (/support/) · About us (/about/) · Contact us (/contact/) · Privacy Policy (/privacy/) · Accessibility (/accessibility/) · Sitemap (/sitemap/)
 
 ## /404.html
 
 - **Title** Page Not Found | ArchiMED
 - **Description** This address is unavailable. Return to ArchiMED or find manuals and tutorials.
 - **H1** Page not found
-- **Main actions** Back to home and Resources
+- **Main actions** Back to home, Manuals and Video tutorials
 - **Schema** Organization, WebSite, WebPage
 
 ### Page not found
@@ -751,4 +780,4 @@ Orient visitors with a single heading, short definition and direct next steps. K
 
 - This address may have changed. Return to the homepage or go straight to the software manuals and tutorials.
 
-**Links** Back to home (/) · Resources (/resources/)
+**Links** Back to home (/) · Manuals (/manuals/) · Video tutorials (/video-tutorials/)

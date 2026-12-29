@@ -1,6 +1,6 @@
 # ArchiMED corporate website
 
-Fourteen standalone HTML documents, shared CSS and browser JavaScript. No dependency installation, build command, server-side code or account is needed. All previews should serve this directory as the domain root.
+Fifteen standalone HTML documents and a legacy Resources redirect, shared CSS and browser JavaScript. No dependency installation, build command, server-side code or account is needed. All previews should serve this directory as the domain root.
 
 ## Preview
 
