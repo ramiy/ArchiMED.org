@@ -986,6 +986,25 @@ footer {
   outline: 3px solid white;
   outline-offset: 3px;
 }
+@media (prefers-reduced-motion: no-preference) {
+  .whatsapp::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    animation: whatsapp-pulse 3s ease-out infinite;
+  }
+  @keyframes whatsapp-pulse {
+    0% {
+      box-shadow: 0 0 0 0 #26d36780;
+    }
+    66%,
+    100% {
+      box-shadow: 0 0 0 1.5rem #26d36700;
+    }
+  }
+}
 .footlinks {
   display: grid;
   grid-template-columns: 1.45fr repeat(4, 1fr);
