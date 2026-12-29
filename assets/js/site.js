@@ -10,7 +10,6 @@ function setMenu(open) {
   toggle.setAttribute("aria-expanded", String(open));
   if (!open) closeMenus();
 }
-toggle.hidden = false;
 toggle.addEventListener("click", () => setMenu(toggle.getAttribute("aria-expanded") !== "true"));
 menus.forEach((menu) =>
   menu.addEventListener("toggle", () => {

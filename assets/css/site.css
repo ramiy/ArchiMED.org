@@ -1140,7 +1140,7 @@ video {
     font-size: 0.875rem;
     padding: 8px 15px;
   }
-  .toggle:not([hidden]) {
+  .toggle {
     order: 2;
     display: grid;
     place-items: center;
@@ -1159,8 +1159,17 @@ video {
     padding-bottom: 1rem;
     font-size: 1rem;
   }
-  .toggle:not([hidden])[aria-expanded="false"] + #nav {
+  .toggle[aria-expanded="false"] + #nav {
     display: none;
+  }
+  /* Keep the initial menu layout stable while the deferred module loads. */
+  @media (scripting: none) {
+    .toggle {
+      display: none;
+    }
+    .toggle[aria-expanded="false"] + #nav {
+      display: flex;
+    }
   }
   #nav details div {
     position: static;
@@ -1372,7 +1381,7 @@ video {
   .bar .logo img {
     width: 29px;
   }
-  .toggle:not([hidden]) {
+  .toggle {
     width: 34px;
   }
   .promise .actions {
