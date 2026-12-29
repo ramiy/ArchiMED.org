@@ -1131,7 +1131,9 @@ video {
   transition: background-color var(--ease);
 }
 .manuals article:hover,
-.manuals article:focus-within {
+.manuals article:focus-within,
+.lesson:hover,
+.lesson:focus-within {
   background: var(--mist);
 }
 .manuals a {
@@ -1178,8 +1180,7 @@ video {
   border: 1px solid #afc6d9;
   font-size: 0.875rem;
 }
-.chip:hover,
-.lesson:hover {
+.chip:hover {
   color: var(--blue);
   background: #e3f0fc;
 }
@@ -1205,7 +1206,7 @@ video {
   align-items: center;
   font-weight: 550;
   padding-block: 14px;
-  padding-inline: 0;
+  padding-inline: 0.75rem;
   block-size: 100%;
 }
 .lesson .icon {
