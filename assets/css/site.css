@@ -257,7 +257,6 @@ footer a:hover {
 }
 .button svg,
 .textlink svg,
-.contact svg,
 .specialties svg,
 .quick svg {
   transition: transform var(--ease);
@@ -365,15 +364,11 @@ a:hover .up {
 .bar > .contact {
   font-size: 0.94rem;
   padding: 10px 20px;
-  gap: 14px;
   border: 1px solid #a9c5dd88;
 }
 .bar > .contact:hover {
   background: #133a56;
   border-color: var(--cyan);
-}
-.contact .up {
-  width: 17px;
 }
 .toggle,
 .toggle .close,
@@ -1436,7 +1431,6 @@ video {
   }
   .bar > .contact {
     font-size: 0.78rem;
-    gap: 7px;
     padding: 7px 13px;
   }
   .bar .logo {
@@ -1484,7 +1478,6 @@ video {
   }
 }
 @container (max-width: 380px) {
-  .bar > .contact .icon,
   .promise .button .icon {
     display: none;
   }
