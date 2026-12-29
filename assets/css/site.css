@@ -696,14 +696,25 @@ a.scroll:hover {
   padding-block: clamp(2rem, 4cqw, 3.5rem);
 }
 .policy .wrap {
-  max-width: 78ch;
+  display: grid;
+  grid-template-columns: 35% minmax(0, 1fr);
+  column-gap: 1rem;
   overflow-wrap: anywhere;
 }
+.policy .wrap > :not(h2) {
+  grid-column: 2;
+}
 .policy h2 {
-  font-size: clamp(1.65rem, 3cqw, 2.5rem);
-  margin-bottom: 1.5rem;
+  grid-column: 1;
+  grid-row: 1;
+  font-size: clamp(1.18rem, 1.56cqw, 1.52rem);
+  font-weight: 650;
+  letter-spacing: -0.03em;
+  line-height: 1.35;
+  margin-bottom: 0;
 }
 .policy h3 {
+  margin-top: 1rem;
   margin-bottom: 1rem;
 }
 .policy .wrap > p:not(.eyebrow),
@@ -1335,6 +1346,12 @@ video {
     grid-template-columns: 1fr;
     gap: 0.5rem;
     padding-block: 1.5rem;
+  }
+  .policy .wrap {
+    display: block;
+  }
+  .policy h2 {
+    margin-bottom: 1rem;
   }
   .manuals article {
     grid-template-columns: 1fr 1fr;

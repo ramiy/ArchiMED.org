@@ -636,7 +636,7 @@ Show three direct destinations with descriptive link text and decorative icons. 
 - **Title** Privacy Policy | ArchiMED
 - **Description** How this website handles visits, downloads, cookies and direct inquiries, with contact details for privacy requests.
 - **H1** Privacy Policy
-- **Main actions** Privacy requests by email and browser cookie settings
+- **Main actions** Read the policy, privacy requests by email and browser cookie settings
 - **Schema** Organization, WebSite, WebPage, BreadcrumbList
 
 ### Privacy Policy
@@ -647,7 +647,7 @@ Show three direct destinations with descriptive link text and decorative icons. 
 
 The [original policy](https://archimed.org/privacy.htm) appears in full in the [page source](../privacy/index.html). Each topic has a heading and a named section. Preserve the wording and original links.
 
-- Privacy disclaimer Terms and conditions - Privacy Policy
+- Privacy disclaimer Terms and conditions
 - Data collected and purposes of processing
 - Method of treatment
 - Retention period
