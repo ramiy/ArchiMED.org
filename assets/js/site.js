@@ -143,7 +143,7 @@ if (viewer || flow) {
       viewer.style.setProperty("--scan", 63 - amount * 50 + "%");
       viewer.style.setProperty("--power", Math.sin(amount * Math.PI));
     }
-    if (flow && automatic && matchMedia("(min-width:761px)").matches) {
+    if (flow && automatic && document.body.clientWidth > 760) {
       const y = flow.getBoundingClientRect().top;
       if (y < innerHeight && y > -flow.offsetHeight) {
         const index = Math.min(3, Math.max(0, Math.floor((0.61 - y / innerHeight) * 4.8)));
