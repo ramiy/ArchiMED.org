@@ -6,7 +6,7 @@
 | ArchiMED Suite | archimed-suite/index.html | https://www.archimed.org/archimed-suite/ |
 | Dental imaging | dental-imaging/index.html | https://www.archimed.org/dental-imaging/ |
 | Veterinary imaging | veterinary-imaging/index.html | https://www.archimed.org/veterinary-imaging/ |
-| 3D imaging | 3d-imaging/index.html | https://www.archimed.org/3d-imaging/ |
+| 3D dental imaging | 3d-dental-imaging/index.html | https://www.archimed.org/3d-dental-imaging/ |
 | Features & technology | technology/index.html | https://www.archimed.org/technology/ |
 | User manuals | manuals/index.html | https://www.archimed.org/manuals/ |
 | Video tutorials | video-tutorials/index.html | https://www.archimed.org/video-tutorials/ |

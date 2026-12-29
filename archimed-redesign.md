@@ -137,7 +137,7 @@ Evaluate, refine, expand, or consolidate the following structure based on your r
 - Tutorials and resources.
 - Contact call to action.
 
-#### 3D Imaging
+#### 3D Dental Imaging
 
 - Interactive introduction.
 - Verified 3D visualization capabilities.

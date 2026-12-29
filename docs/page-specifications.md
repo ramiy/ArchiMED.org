@@ -22,13 +22,13 @@ Orient visitors with a single heading, short definition and direct next steps. K
 
 - Advanced 2D and 3D imaging software for dental and veterinary professionals.
 
-**Links** Explore the suite (/archimed-suite/) · Watch overview (/assets/media/volume-tour.mp4) · Scroll to explore (#workflow)
+**Links** Explore the suite (/archimed-suite/) · Watch overview (/assets/media/3d-dental-imaging-volume-tour.mp4) · Scroll to explore (#workflow)
 
 ### Capabilities
 
 Provide four icon and text deep links. Stack into two columns on phones. Hide the decorative icons from assistive technology.
 
-**Links** 2D & 3D imaging (/3d-imaging/) · DICOM compatible (/technology/#dicom) · Multi-platform (/technology/#requirements) · Image management (/archimed-suite/#archive)
+**Links** 3D dental imaging (/3d-dental-imaging/) · DICOM compatible (/technology/#dicom) · Multi-platform (/technology/#requirements) · Image management (/archimed-suite/#archive)
 
 ### From acquisition to archive
 
@@ -36,7 +36,7 @@ Explain the four tasks with a selectable image and numbered steps. Scroll advanc
 
 **Label** The workflow
 
-**Assets** dental.webp, reconstruction.webp, compare.webp, archive.webp
+**Assets** dental.webp, 3d-dental-imaging-reconstruction.webp, compare.webp, archive.webp
 
 - 01 Acquire
 - Choose a connected sensor or import a CT or CBCT study. Save the acquisition to the selected patient record.
@@ -120,7 +120,7 @@ Orient visitors with a single heading, short definition and direct next steps. K
 
 - Acquire X-rays, review a 3D study and find earlier exams in a single patient archive. ArchiMED Suite 5 brings these tasks together on your workstation.
 
-**Links** Ask about the suite (/contact/) · Watch overview (/assets/media/volume-tour.mp4)
+**Links** Ask about the suite (/contact/) · Watch overview (/assets/media/3d-dental-imaging-volume-tour.mp4)
 
 ### From acquisition to archive
 
@@ -128,7 +128,7 @@ Explain the four tasks with a selectable image and numbered steps. Scroll advanc
 
 **Label** The workflow
 
-**Assets** dental.webp, reconstruction.webp, compare.webp, archive.webp
+**Assets** dental.webp, 3d-dental-imaging-reconstruction.webp, compare.webp, archive.webp
 
 - 01 Acquire
 - Choose a connected sensor or import a CT or CBCT study. Save the acquisition to the selected patient record.
@@ -212,7 +212,7 @@ Pair each task with a software screenshot and link to the relevant reference. Ke
 - 3D reconstruction
 - Open CT or cone beam CT studies in the 3D module. Follow the arch in a reconstructed panoramic view and inspect individual cross sections.
 
-**Links** Image acquisition (PDF) (PDF) · Find FMX tutorials (/video-tutorials/#dental) · Measurement tools (PDF) (PDF) · Discover 3D imaging (/3d-imaging/)
+**Links** Image acquisition (PDF) (PDF) · Find FMX tutorials (/video-tutorials/#dental) · Measurement tools (PDF) (PDF) · Discover 3D dental imaging (/3d-dental-imaging/)
 
 ### Learn at your own pace
 
@@ -293,7 +293,7 @@ Close with a clear inquiry path on a contrasting navy surface. The action remain
 
 **Links** Contact us (/contact/)
 
-## /3d-imaging/
+## /3d-dental-imaging/
 
 - **Title** 3D Dental Imaging & CBCT Viewer | ArchiMED Suite
 - **Description** Explore the 3D module for CT and CBCT studies. Learn how axial views, panoramic reconstructions and cross sections work together.
@@ -307,11 +307,11 @@ Orient visitors with a single heading, short definition and direct next steps. K
 
 **Label** ArchiMED 3D module
 
-**Assets** hero-3d-imaging.webp
+**Assets** hero-3d-dental-imaging.webp
 
 - Import CT or cone beam computed tomography (CBCT) studies and explore a volume from several perspectives. The interactive jaw is an illustration. Watch the overview to see the software itself.
 
-**Links** Watch overview (/assets/media/volume-tour.mp4) · Ask about 3D (/contact/)
+**Links** Watch overview (/assets/media/3d-dental-imaging-volume-tour.mp4) · Ask about 3D (/contact/)
 
 ### One study, linked views
 
@@ -319,7 +319,7 @@ Pair each of the three steps with its matching software screenshot. Preserve the
 
 **Label** Reconstruction
 
-**Assets** reconstruction.webp
+**Assets** 3d-dental-imaging-reconstruction.webp
 
 - Trace the arch
 - Start with an axial slice. Define a curve along the dental arch to reconstruct the panoramic image.
@@ -723,7 +723,7 @@ Use divided rows to explain individual tasks and route readers to the relevant r
 - Videos and documents
 - The on-site walkthrough has English text cues and a visual transcript. Some legacy videos and PDF manuals may lack captions, tags or equivalent descriptions. Send us the title and the format you need.
 
-**Links** Browse the sitemap (/sitemap/) · Read the 3D description (/3d-imaging/) · Request another format (mailto)
+**Links** Browse the sitemap (/sitemap/) · Read the 3D dental imaging description (/3d-dental-imaging/) · Request another format (mailto)
 
 ## /sitemap/
 
@@ -752,7 +752,7 @@ Group text links by destination. Keep links underlined and reachable by keyboard
 **Label** Directory
 
 - Software
-- Home ArchiMED Suite 3D imaging Features & technology
+- Home ArchiMED Suite 3D dental imaging Features & technology
 - Solutions
 - Dental imaging Veterinary imaging
 - Resources & Support
@@ -762,7 +762,7 @@ Group text links by destination. Keep links underlined and reachable by keyboard
 - Website
 - Privacy Policy Accessibility Sitemap
 
-**Links** ArchiMED Suite (/archimed-suite/) · 3D imaging (/3d-imaging/) · Features & technology (/technology/) · Dental imaging (/dental-imaging/) · Veterinary imaging (/veterinary-imaging/) · User manuals (/manuals/) · Video tutorials (/video-tutorials/) · Support (/support/) · About us (/about/) · Contact us (/contact/) · Privacy Policy (/privacy/) · Accessibility (/accessibility/) · Sitemap (/sitemap/)
+**Links** ArchiMED Suite (/archimed-suite/) · 3D dental imaging (/3d-dental-imaging/) · Features & technology (/technology/) · Dental imaging (/dental-imaging/) · Veterinary imaging (/veterinary-imaging/) · User manuals (/manuals/) · Video tutorials (/video-tutorials/) · Support (/support/) · About us (/about/) · Contact us (/contact/) · Privacy Policy (/privacy/) · Accessibility (/accessibility/) · Sitemap (/sitemap/)
 
 ## /404.html
 

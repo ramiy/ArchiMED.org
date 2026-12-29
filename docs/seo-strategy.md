@@ -8,7 +8,7 @@ Map one primary task per URL. Phrases below come from the source manual, tutoria
 | /archimed-suite/ | Practice leads evaluating features | ArchiMED Suite, X-ray image management |
 | /dental-imaging/ | Dental teams comparing workflows | dental imaging software, Full Mouth Series |
 | /veterinary-imaging/ | Veterinary teams choosing an edition | veterinary X-ray software, animal intraoral imaging |
-| /3d-imaging/ | Dentists exploring reconstruction | 3D dental imaging, CBCT viewer |
+| /3d-dental-imaging/ | Dentists exploring reconstruction | 3D dental imaging, CBCT viewer |
 | /technology/ | Technical staff checking integration | ArchiMED requirements, DICOM compatibility |
 | /manuals/ | Users finding PDF documentation | ArchiMED manual, Italian and English guides |
 | /video-tutorials/ | Teams learning software tasks | ArchiMED video tutorials, dental and veterinary imaging lessons |
