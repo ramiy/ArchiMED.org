@@ -1,0 +1,57 @@
+@import url("site.css");
+
+urlset {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  padding: clamp(1.25rem, 5vw, 4rem) max(5vw, (100vw - 58rem) / 2);
+  background: radial-gradient(ellipse at top right, #0d3662, transparent 60%), var(--navy);
+}
+
+urlset::before {
+  order: -2;
+  content: "ArchiMED";
+  display: block;
+  padding-left: 3rem;
+  background: url("../images/mark.svg") left center / 2.25rem no-repeat;
+  color: white;
+  font-size: 1.75rem;
+  font-weight: 800;
+  letter-spacing: -.055em;
+}
+
+urlset::after {
+  order: -1;
+  content: "XML sitemap";
+  display: block;
+  color: var(--cyan);
+  font-size: clamp(2rem, 5vw, 3.65rem);
+  font-weight: 600;
+  letter-spacing: -.052em;
+  margin-block: 1.5rem;
+}
+
+url {
+  display: block;
+  background: white;
+  padding-inline: clamp(1rem, 4vw, 2.5rem);
+}
+
+url:first-child {
+  border-radius: var(--radius) var(--radius) 0 0;
+}
+
+url:last-child {
+  border-radius: 0 0 var(--radius) var(--radius);
+}
+
+loc {
+  display: block;
+  padding-block: 1rem;
+  color: var(--blue);
+  overflow-wrap: anywhere;
+}
+
+url + url loc {
+  border-top: 1px solid var(--line);
+}

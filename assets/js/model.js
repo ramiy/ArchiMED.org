@@ -45,7 +45,7 @@ const fragment = `
   }`;
 
 async function geometry() {
-  const response = await fetch("/assets/models/jaw.bin.gz");
+  const response = await fetch(new URL("../models/jaw.bin.gz", import.meta.url));
   if (!response.ok) throw Error("Model missing");
   let data = await response.arrayBuffer();
   // Some hosts decode .gz through Content-Encoding before fetch resolves.
