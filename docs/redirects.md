@@ -13,7 +13,9 @@ The root _redirects file contains proposed permanent rules for hosts supporting 
 | /page-contact.htm | /contact/ |
 | /privacy.htm | /privacy/ |
 
-Before changing DNS, retain a separate origin or explicit routes for /video/, /open.php and /download.php on both historical hostnames. The site serves the ten manuals from assets/manuals/ and 48 tutorials from assets/video/. Keep the historical video routes available for existing bookmarks. Existing bookmarks to the legacy PDF reader still require the full query string. Do not send these requests through a blanket redirect to static pages.
+The legacy /video/ index redirects to /video-tutorials/. Individual /video/ paths retain their directory and filename under /assets/video/. The /open.php and /download.php rules match the original file, lang and nome query parameters and route each manual to /assets/manuals/. Preserve PDF page fragments such as #page=52.
+
+The media rules use Netlify-style query matching and splats. On GitHub Pages, the custom 404 loads assets/js/legacy-media.js for browser navigation to the old media URLs. This fallback requires JavaScript. Direct requests from video players and download clients need server-side redirects on the original host.
 
 Keep exact path capitalization and spaces encoded in video URLs. Verify byte-range playback, PDF MIME types, redirects and fragments in a staging browser. Compare historical search and traffic exports with the inventory before committing to a cutover. The old homepage includes a commented-out medical slide. Confirm any historic medical landing pages independently before assigning redirects.
 

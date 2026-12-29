@@ -6,3 +6,29 @@
 /page-manual.php    /manuals/#manuals                    301
 /page-contact.htm   /contact/                              301
 /privacy.htm        /privacy/                              301
+
+# Legacy tutorial paths retain their original directory and filename.
+/video/             /video-tutorials/                      301
+/video/*            /assets/video/:splat                  301
+
+# Match the original reader and download links by their nome parameter.
+/open.php file=:file lang=:lang nome=ArchiMED%20Suite_v5_ENG_2023-12.pdf /assets/manuals/ArchiMED-Suite_v5_ENG_2023-12.pdf 301
+/open.php file=:file lang=:lang nome=ArchiMED%20Suite_v5_ITA_2023-12.pdf /assets/manuals/ArchiMED-Suite_v5_ITA_2023-12.pdf 301
+/open.php file=:file lang=:lang nome=Ardet%20Imaging_v5_ENG_2023-12.pdf /assets/manuals/Ardet-Imaging_v5_ENG_2023-12.pdf 301
+/open.php file=:file lang=:lang nome=Ardet%20Imaging_v5_ITA_2023-12.pdf /assets/manuals/Ardet-Imaging_v5_ITA_2023-12.pdf 301
+/open.php file=:file lang=:lang nome=Deep-View_v5_ENG_2023-12.pdf /assets/manuals/Deep-View_v5_ENG_2023-12.pdf 301
+/open.php file=:file lang=:lang nome=Deep-View_v5_ITA_2023-12.pdf /assets/manuals/Deep-View_v5_ITA_2023-12.pdf 301
+/open.php file=:file lang=:lang nome=Nical%20Image%20Plus_v5_ENG_2023-12.pdf /assets/manuals/Nical-Image-Plus_v5_ENG_2023-12.pdf 301
+/open.php file=:file lang=:lang nome=Nical%20Image%20Plus_v5_ITA_2023-12.pdf /assets/manuals/Nical-Image-Plus_v5_ITA_2023-12.pdf 301
+/open.php file=:file lang=:lang nome=OrisWinDGSuite_v5_ENG_2023-12.pdf /assets/manuals/OrisWinDGSuite_v5_ENG_2023-12.pdf 301
+/open.php file=:file lang=:lang nome=OrisWinDGSuite_v5_ITA_2023-12.pdf /assets/manuals/OrisWinDGSuite_v5_ITA_2023-12.pdf 301
+/download.php file=:file lang=:lang nome=ArchiMED%20Suite_v5_ENG_2023-12.pdf /assets/manuals/ArchiMED-Suite_v5_ENG_2023-12.pdf 301
+/download.php file=:file lang=:lang nome=ArchiMED%20Suite_v5_ITA_2023-12.pdf /assets/manuals/ArchiMED-Suite_v5_ITA_2023-12.pdf 301
+/download.php file=:file lang=:lang nome=Ardet%20Imaging_v5_ENG_2023-12.pdf /assets/manuals/Ardet-Imaging_v5_ENG_2023-12.pdf 301
+/download.php file=:file lang=:lang nome=Ardet%20Imaging_v5_ITA_2023-12.pdf /assets/manuals/Ardet-Imaging_v5_ITA_2023-12.pdf 301
+/download.php file=:file lang=:lang nome=Deep-View_v5_ENG_2023-12.pdf /assets/manuals/Deep-View_v5_ENG_2023-12.pdf 301
+/download.php file=:file lang=:lang nome=Deep-View_v5_ITA_2023-12.pdf /assets/manuals/Deep-View_v5_ITA_2023-12.pdf 301
+/download.php file=:file lang=:lang nome=Nical%20Image%20Plus_v5_ENG_2023-12.pdf /assets/manuals/Nical-Image-Plus_v5_ENG_2023-12.pdf 301
+/download.php file=:file lang=:lang nome=Nical%20Image%20Plus_v5_ITA_2023-12.pdf /assets/manuals/Nical-Image-Plus_v5_ITA_2023-12.pdf 301
+/download.php file=:file lang=:lang nome=OrisWinDGSuite_v5_ENG_2023-12.pdf /assets/manuals/OrisWinDGSuite_v5_ENG_2023-12.pdf 301
+/download.php file=:file lang=:lang nome=OrisWinDGSuite_v5_ITA_2023-12.pdf /assets/manuals/OrisWinDGSuite_v5_ITA_2023-12.pdf 301
