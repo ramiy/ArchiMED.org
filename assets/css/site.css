@@ -1080,7 +1080,7 @@ footer {
   inline-size: fit-content;
   text-align: center;
 }
-@container (max-inline-size: 1100px) {
+@container (inline-size <= 1100px) {
   .legal > div {
     position: static;
     text-align: start;
@@ -1210,7 +1210,7 @@ video {
   inline-size: 18px;
 }
 
-@container (max-inline-size: 1040px) {
+@container (inline-size <= 1040px) {
   .wrap {
     inline-size: 91%;
   }
@@ -1253,7 +1253,7 @@ video {
     padding-block: 1rem;
   }
 }
-@container (max-inline-size: 900px) {
+@container (inline-size <= 900px) {
   .bar {
     flex-wrap: wrap;
     min-block-size: 74px;
@@ -1353,7 +1353,7 @@ video {
     font-size: 5.5cqi;
   }
 }
-@container (max-inline-size: 760px) {
+@container (inline-size <= 760px) {
   .wrap {
     inline-size: 89%;
   }
@@ -1500,7 +1500,7 @@ video {
     font-size: 0.75rem;
   }
 }
-@container (max-inline-size: 490px) {
+@container (inline-size <= 490px) {
   .bar {
     min-block-size: 68px;
     gap: 0.35rem;
@@ -1556,7 +1556,7 @@ video {
     padding-inline-end: 6px;
   }
 }
-@container (max-inline-size: 380px) {
+@container (inline-size <= 380px) {
   .promise .button .icon {
     display: none;
   }
@@ -1624,7 +1624,7 @@ video {
   .hero h1, .intro h1 { font-size: clamp(2rem, 5.9vi, 5rem); }
   h2 { font-size: 2rem; }
   h3 { font-size: 1.25rem; }
-  @media (max-width: 900px) {
+  @media (width <= 900px) {
     .stage, .intro-grid.illustrated, .rows article, .specialties,
     .quick, .lessons ul, .manuals article, .footlinks, .specs .wrap { grid-template-columns: 100%; gap: 1rem; }
     .columns .wrap { display: block; }
