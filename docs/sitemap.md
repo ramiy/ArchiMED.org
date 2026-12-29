@@ -8,7 +8,7 @@
 | Veterinary imaging | veterinary-imaging/index.html | https://www.archimed.org/veterinary-imaging/ |
 | 3D imaging | 3d-imaging/index.html | https://www.archimed.org/3d-imaging/ |
 | Features & technology | technology/index.html | https://www.archimed.org/technology/ |
-| Manuals | manuals/index.html | https://www.archimed.org/manuals/ |
+| User manuals | manuals/index.html | https://www.archimed.org/manuals/ |
 | Video tutorials | video-tutorials/index.html | https://www.archimed.org/video-tutorials/ |
 | Support | support/index.html | https://www.archimed.org/support/ |
 | About us | about/index.html | https://www.archimed.org/about/ |

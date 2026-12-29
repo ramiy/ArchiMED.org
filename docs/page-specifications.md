@@ -414,21 +414,21 @@ Close with a clear inquiry path on a contrasting navy surface. The action remain
 
 ## /manuals/
 
-- **Title** Manuals | ArchiMED
+- **Title** User manuals | ArchiMED
 - **Description** Download English and Italian PDF manuals for ArchiMED Suite 5, Deep-View, Ardet Imaging, Nical Image Plus and OrisWin DG Suite.
-- **H1** Manuals
-- **Main actions** Browse manuals and Video tutorials
+- **H1** User manuals
+- **Main actions** Browse user manuals and Video tutorials
 - **Schema** Organization, WebSite, CollectionPage, BreadcrumbList
 
-### Manuals
+### User manuals
 
 **Label** Resource library
 
-**Assets** hero-resources.webp
+**Assets** hero-manuals.webp
 
 - Choose your software and language to open the PDF user manual in English or Italian.
 
-**Links** Browse manuals (#manuals) · Video tutorials (/video-tutorials/)
+**Links** Browse user manuals (#manuals) · Video tutorials (/video-tutorials/)
 
 ### User manuals
 
@@ -463,7 +463,7 @@ Resolve practical questions with independent native disclosure controls alongsid
 - **Title** Video tutorials | ArchiMED
 - **Description** Search 48 ArchiMED video tutorials covering dental imaging, 3D reconstruction, veterinary intraoral exams and total body radiography.
 - **H1** Video tutorials
-- **Main actions** Browse tutorials and Manuals
+- **Main actions** Browse tutorials and User manuals
 - **Schema** Organization, WebSite, CollectionPage, BreadcrumbList
 
 ### Video tutorials
@@ -474,7 +474,7 @@ Resolve practical questions with independent native disclosure controls alongsid
 
 - Find lessons on image acquisition, 3D views, patient records or printing for dental and veterinary teams.
 
-**Links** Browse tutorials (#tutorials) · Manuals (/manuals/)
+**Links** Browse tutorials (#tutorials) · User manuals (/manuals/)
 
 ### Browse lessons
 
@@ -508,7 +508,7 @@ Resolve practical questions with independent native disclosure controls alongsid
 - **Title** ArchiMED Technical Support | Setup & Licensing
 - **Description** Find installation instructions, licensing information and troubleshooting guidance for ArchiMED Suite. Contact Digital Imaging for technical help.
 - **H1** How can we help?
-- **Main actions** Email support and Browse manuals and Video tutorials
+- **Main actions** Email support and Browse user manuals and Video tutorials
 - **Schema** Organization, WebSite, WebPage, BreadcrumbList
 
 ### How can we help?
@@ -521,7 +521,7 @@ Orient visitors with a single heading, short definition and direct next steps. K
 
 - Find setup instructions and troubleshooting steps for ArchiMED Suite, or contact Digital Imaging about your installation.
 
-**Links** Email support (mailto) · Browse manuals (/manuals/) · Video tutorials (/video-tutorials/)
+**Links** Email support (mailto) · Browse user manuals (/manuals/) · Video tutorials (/video-tutorials/)
 
 ### Set up your workstation
 
@@ -598,7 +598,7 @@ Use divided rows to explain individual tasks and route readers to the relevant r
 - Our office
 - Via Vittorio Alfieri 12/A/B 10042 Nichelino (Turin), Italy
 
-**Links** Explore the technology (/technology/) · Browse manuals (/manuals/) · Video tutorials (/video-tutorials/) · Discuss a partnership (mailto) · +39 011 6056962 (tel)
+**Links** Explore the technology (/technology/) · Browse user manuals (/manuals/) · Video tutorials (/video-tutorials/) · Discuss a partnership (mailto) · +39 011 6056962 (tel)
 
 ### Illustration & model credits
 
@@ -756,20 +756,20 @@ Group text links by destination. Keep links underlined and reachable by keyboard
 - Solutions
 - Dental imaging Veterinary imaging
 - Resources & Support
-- Manuals Video tutorials Support
+- User manuals Video tutorials Support
 - Company
 - About us Contact us
 - Website
 - Privacy Policy Accessibility Sitemap
 
-**Links** ArchiMED Suite (/archimed-suite/) · 3D imaging (/3d-imaging/) · Features & technology (/technology/) · Dental imaging (/dental-imaging/) · Veterinary imaging (/veterinary-imaging/) · Manuals (/manuals/) · Video tutorials (/video-tutorials/) · Support (/support/) · About us (/about/) · Contact us (/contact/) · Privacy Policy (/privacy/) · Accessibility (/accessibility/) · Sitemap (/sitemap/)
+**Links** ArchiMED Suite (/archimed-suite/) · 3D imaging (/3d-imaging/) · Features & technology (/technology/) · Dental imaging (/dental-imaging/) · Veterinary imaging (/veterinary-imaging/) · User manuals (/manuals/) · Video tutorials (/video-tutorials/) · Support (/support/) · About us (/about/) · Contact us (/contact/) · Privacy Policy (/privacy/) · Accessibility (/accessibility/) · Sitemap (/sitemap/)
 
 ## /404.html
 
 - **Title** Page Not Found | ArchiMED
 - **Description** This address is unavailable. Return to ArchiMED or find manuals and tutorials.
 - **H1** Page not found
-- **Main actions** Back to home, Manuals and Video tutorials
+- **Main actions** Back to home, User manuals and Video tutorials
 - **Schema** Organization, WebSite, WebPage
 
 ### Page not found
@@ -782,4 +782,4 @@ Orient visitors with a single heading, short definition and direct next steps. K
 
 - This address may have changed. Return to the homepage or go straight to the software manuals and tutorials.
 
-**Links** Back to home (/) · Manuals (/manuals/) · Video tutorials (/video-tutorials/)
+**Links** Back to home (/) · User manuals (/manuals/) · Video tutorials (/video-tutorials/)

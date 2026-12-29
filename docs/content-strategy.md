@@ -1,7 +1,7 @@
 # Audience, information architecture and implementation plan
 
 1. Establish verifiable claims from the public site and Suite 5 manual. Use the 3D module and FMX as specific product examples.
-2. Give prospective practices a choice between Dental Imaging and Veterinary Imaging, then route them to the Suite, 3D or Technology pages and a compatibility inquiry. Give current users direct access to Manuals, Video tutorials and Support. Send distributors to About and Contact.
+2. Give prospective practices a choice between Dental Imaging and Veterinary Imaging, then route them to the Suite, 3D or Technology pages and a compatibility inquiry. Give current users direct access to User manuals, Video tutorials and Support. Send distributors to About and Contact.
 3. Home begins with the product promise, optional anatomical viewer and walkthrough. Follow with capability links, an acquisition-to-archive walkthrough, specialty photography, learning resources, product questions and direct contact.
 4. Lead product pages with a short definition and a next action. Explain tasks with real software images and links to manual chapters. Provide manuals by language and searchable lessons by practice on separate pages. Support covers setup, licensing and troubleshooting. Privacy covers cookies and requests. Accessibility and Sitemap provide feedback and alternate routes. Include a recovery page.
 5. Establish navy and cyan design tokens, a folded diamond mark, shared navigation and semantic page structure. Add CSS and JavaScript only as enhancements. Use a manual, progressively loaded anatomical viewer and an optional silent software tour.

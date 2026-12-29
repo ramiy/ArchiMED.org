@@ -8,7 +8,7 @@ Use Digital Imaging S.r.l. consistently as the publisher and ArchiMED Suite 5 as
 | Which exams does it handle? | Dental, Veterinary and 3D pages |
 | How do the views relate? | Reconstruction walkthrough and manual chapter |
 | Can we connect our device? | Technology table, dated device appendix and support |
-| Where can I find manuals, lessons and help? | Manuals, Video tutorials, Support and Contact |
+| Where can I find manuals, lessons and help? | User manuals, Video tutorials, Support and Contact |
 
 At each release reconcile names, supported equipment and requirements with the current manual. Mark historical dates clearly. Maintain stable deep links to reference documents. The organization and software graph share persistent IDs. Avoid unsupported review markup, invented authors, fabricated revision dates or promised rankings.
 
