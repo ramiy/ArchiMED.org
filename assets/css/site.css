@@ -758,8 +758,7 @@ canvas:active {
   padding-block: 2rem;
   padding-inline: 0;
 }
-.rows article:last-child,
-.manuals article:last-child {
+.rows article:last-child {
   padding-block-end: 0;
 }
 .rows p {
@@ -1128,7 +1127,12 @@ video {
   grid-template-columns: 1fr 140px 140px;
   align-items: center;
   padding-block: 1.25rem;
-  padding-inline: 0;
+  padding-inline: 0.75rem;
+  transition: background-color var(--ease);
+}
+.manuals article:hover,
+.manuals article:focus-within {
+  background: var(--mist);
 }
 .manuals a {
   justify-content: start;
