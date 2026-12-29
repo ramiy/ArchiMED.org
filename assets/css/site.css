@@ -601,25 +601,6 @@ canvas:active {
   font-size: 0.8rem;
   margin-top: 4px;
 }
-a.scroll {
-  position: absolute;
-  display: flex;
-  gap: 10px;
-  align-items: center;
-  left: 0;
-  bottom: 36px;
-  color: #abc3db;
-  font-size: 0.78rem;
-  font-weight: 550;
-  letter-spacing: 0.03em;
-}
-a.scroll svg {
-  color: var(--cyan);
-  width: 18px;
-}
-a.scroll:hover {
-  color: white;
-}
 .specs {
   border-block: 1px solid var(--glass);
   background: #081b32;
@@ -1353,9 +1334,6 @@ video {
   .toolset button {
     width: 36px;
     height: 40px;
-  }
-  a.scroll {
-    display: none;
   }
   .specs .wrap {
     grid-template-columns: 1fr 1fr;
