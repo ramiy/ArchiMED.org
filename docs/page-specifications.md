@@ -579,7 +579,7 @@ Orient visitors with a single heading, short definition and direct next steps. K
 
 **Assets** hero-about.webp
 
-- Based in Nichelino, near Turin, Italy, we develop ArchiMED Suite for dental and veterinary imaging professionals.
+- Based in Nichelino, near Turin, Italy, we develop the ArchiMED Suite software for dental and veterinary imaging professionals.
 
 **Links** Get in touch (/contact/) · See our software (/archimed-suite/)
 
