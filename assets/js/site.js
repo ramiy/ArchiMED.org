@@ -85,22 +85,12 @@ if (search) {
 }
 
 const viewer = document.querySelector(".viewer");
-if (viewer && window.WebGLRenderingContext && window.DecompressionStream) {
-  const launch = viewer.querySelector(".launch");
-  const status = viewer.querySelector(".model-note");
-  launch.hidden = false;
-  launch.addEventListener("click", async () => {
-    launch.disabled = true;
-    status.textContent = "Loading model…";
-    try {
-      const { openModel } = await import("./model.js");
-      await openModel(viewer);
-    } catch {
-      status.textContent = "3D unavailable. Showing the illustration.";
-    } finally {
-      launch.disabled = false;
-    }
-  });
+if (viewer) {
+  import("./model.js")
+    .then(({ openModel }) => openModel(viewer))
+    .catch(() => {
+      viewer.hidden = true;
+    });
 }
 
 // Preserve manual selections when scrolling through the workflow.

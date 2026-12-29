@@ -14,11 +14,11 @@ Each section below lists its content and actions. For panels without a separate 
 
 ### Imaging in a new dimension.
 
-Orient visitors with a single heading, short definition and direct next steps. Keep all text visible on load. Include the breadcrumb on internal pages. Show the illustrative model with a descriptive fallback and an optional keyboard-operated WebGL scene. Offer the captioned silent tour.
+Orient visitors with a single heading, short definition and direct next steps. Keep all text visible on load. Include the breadcrumb on internal pages. Load the keyboard-operated jaw model automatically on supported devices. Offer the captioned silent tour.
 
 **Label** ArchiMED Suite 5
 
-**Assets** volume.webp
+**Assets** jaw.bin.gz (viewer), volume.webp (social preview)
 
 - Advanced 2D and 3D imaging software for dental and veterinary professionals.
 
@@ -719,7 +719,7 @@ Use divided rows to explain individual tasks and route readers to the relevant r
 - Keyboard navigation
 - Use Tab to move between links and buttons. Use Enter or Space to open menus. Escape closes an open menu or the video dialog. A skip link takes you directly to the page content.
 - Motion and 3D
-- Turn on reduced motion in your operating system for static transitions. The illustration stays visible until you open the optional 3D viewer. Rotation, layers and zoom have button alternatives to dragging.
+- The homepage shows an interactive jaw model on supported devices. Use the buttons to rotate, change layers, zoom or reset the view. Turn on reduced motion in your operating system to stop the model from turning as you scroll.
 - Videos and documents
 - The on-site walkthrough has English text cues and a visual transcript. Some legacy videos and PDF manuals may lack captions, tags or equivalent descriptions. Send us the title and the format you need.
 

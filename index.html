@@ -20,6 +20,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" type="image/svg+xml" href="/assets/images/mark.svg?v=2">
     <link rel="preload" href="/assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="modulepreload" href="/assets/js/model.js">
     <link rel="stylesheet" href="/assets/css/site.css?v=4">
     <script type="application/ld+json">
       {
@@ -277,15 +278,6 @@
           <div class="viewer">
             <div class="viewport">
               <div class="ticks" aria-hidden="true"></div>
-              <img
-                class="volume"
-                src="/assets/images/volume.webp?v=3"
-                srcset="/assets/images/volume-small.webp?v=3 768w, /assets/images/volume.webp?v=3 1402w"
-                sizes="(max-width: 760px) 93vw, 47vw"
-                width="1402"
-                height="1402"
-                alt="Illustration of an upper and lower jaw showing tooth roots through translucent bone"
-                fetchpriority="high">
               <canvas
                 hidden
                 aria-label="Illustrative 3D jaw model. Use the controls below or drag to rotate."
@@ -295,23 +287,6 @@
               <span class="coordinate" aria-hidden="true"></span>
             </div>
             <div class="controls">
-              <button type="button" class="launch" hidden>
-                <svg
-                  aria-hidden="true"
-                  class="icon cube"
-                  width="22"
-                  height="22"
-                  fill="none"
-                  viewBox="0 0 24 24"
-                  stroke="currentColor"
-                  stroke-width="1.7"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10" />
-                </svg>
-                Explore in 3D
-              </button>
               <div class="toolset" hidden role="group" aria-label="3D model controls">
                 <button type="button" data-action="left" aria-label="Rotate left" title="Rotate left">
                   <svg
@@ -414,24 +389,8 @@
                     <path d="M4 11a8 8 0 1 1 2 7M4 4v7h7" />
                   </svg>
                 </button>
-                <button type="button" data-action="close" aria-label="Close 3D model" title="Close 3D model">
-                  <svg
-                    aria-hidden="true"
-                    class="icon close"
-                    width="22"
-                    height="22"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    stroke="currentColor"
-                    stroke-width="1.7"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M5 5l14 14M5 19 19 5" />
-                  </svg>
-                </button>
               </div>
-              <span class="model-note" role="status"></span>
+              <span class="model-note" role="status">Loading 3D model…</span>
             </div>
           </div>
           <a href="#workflow" class="scroll">

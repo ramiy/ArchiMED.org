@@ -207,7 +207,6 @@ dialog p {
 .watch,
 .textlink,
 .contact,
-.launch,
 .chip {
   display: inline-flex;
   align-items: center;
@@ -218,7 +217,6 @@ dialog p {
 }
 .button,
 .bar > .contact,
-.launch,
 .chip {
   border-radius: 100px;
 }
@@ -369,8 +367,7 @@ a:hover .up {
   gap: 14px;
   border: 1px solid #a9c5dd88;
 }
-.bar > .contact:hover,
-.launch:hover {
+.bar > .contact:hover {
   background: #133a56;
   border-color: var(--cyan);
 }
@@ -417,6 +414,19 @@ a:hover .up {
   z-index: 1;
   pointer-events: none;
 }
+.stage:has(.viewer[hidden]) .promise {
+  grid-column: 1 / -1;
+  justify-self: center;
+}
+@media (scripting: none) {
+  .viewer {
+    display: none;
+  }
+  .stage {
+    display: flex;
+    justify-content: center;
+  }
+}
 .promise > * {
   pointer-events: auto;
 }
@@ -454,6 +464,14 @@ a:hover .up {
   border-radius: 50%;
   background: radial-gradient(ellipse, #127be22b, transparent 69%);
 }
+.hero .viewport:before {
+  border-radius: 0;
+  background: radial-gradient(ellipse, #178cff38, #106ad11c 65%);
+  mask-image:
+    linear-gradient(transparent, black 12% 88%, transparent),
+    linear-gradient(90deg, transparent 3%, black 19% 81%, transparent 97%);
+  mask-composite: intersect;
+}
 .volume,
 canvas {
   width: 100%;
@@ -461,8 +479,11 @@ canvas {
   position: absolute;
   inset: 0;
 }
-.volume {
+.volume,
+.hero canvas {
   mix-blend-mode: screen;
+}
+.volume {
   mask-image:
     linear-gradient(transparent, black 10% 93%, transparent),
     linear-gradient(90deg, transparent, black 8% 94%, transparent);
@@ -536,7 +557,10 @@ canvas:active {
   right: 0;
   text-align: center;
 }
-.launch,
+.controls:has(.toolset[hidden]) {
+  top: 50%;
+  transform: translateY(-50%);
+}
 .toolset {
   display: inline-flex;
   align-items: center;
@@ -544,14 +568,7 @@ canvas:active {
   border: 1px solid #70cde561;
   color: #e4f6ff;
   font-size: 0.84rem;
-  padding: 9px 18px;
   font-weight: 550;
-}
-.launch .cube {
-  color: var(--cyan);
-  width: 18px;
-}
-.toolset {
   padding: 1px 6px;
   border-radius: 25px;
 }
@@ -656,7 +673,6 @@ a.scroll:hover {
 .intro h1 {
   max-width: 21ch;
 }
-.hero .volume,
 .intro .volume {
   object-fit: contain;
   inset: 3% 12.4%;
@@ -1511,8 +1527,7 @@ video {
     color: CanvasText;
   }
   .button,
-  .toolset,
-  .launch {
+  .toolset {
     border: 1px solid ButtonText;
   }
   .section summary:after {
