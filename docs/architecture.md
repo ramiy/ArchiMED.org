@@ -1,0 +1,19 @@
+# Static architecture and asset register
+
+Each directory is a complete HTML response with direct links. Native details elements expose menus, questions and workflow panels independently of JavaScript. CSS controls responsive layout. A deferred ES module adds filtering, motion, keyboard behavior and media playback. A dynamic import fetches the WebGL renderer only after the visitor requests the model. No package manifest, CMS, runtime framework, database, tracking script or server process is required on the host.
+
+Keep existing English paths at the root. A future Italian translation can live under /it/ with translated copy, local navigation, lang, localized canonical URLs, reciprocal hreflang links and an updated XML sitemap. Italian manuals alone do not count as translated pages.
+
+## Assets
+
+| Local files | Source and use |
+| --- | --- |
+| assets/images/mark.svg | Original folded diamond artwork and new wordmark styling for the proposal. Confirm brand use. |
+| assets/fonts/manrope.woff2 | [Manrope Latin variable](https://cdn.jsdelivr.net/fontsource/fonts/manrope:vf@latest/latin-wght-normal.woff2), self-hosted snapshot. SIL Open Font License 1.1 in assets/fonts/OFL.txt. |
+| volume, dental, veterinary WebP sizes | Original AI-generated illustrations for this redesign. No real patient data supplied. The people and interfaces in the practice scenes are illustrative. |
+| assets/models/jaw.bin.gz | BodyParts3D / Anatomography © DBCLS, adapted by OrganUI. See [model licence, modifications and format](../assets/models/README.md). |
+| reconstruction.webp and volume-tour.mp4 | [Digital Imaging 3D Overview](https://archimed.org/video/Dental/Video/Video_17.mp4), 24-second silent excerpt from second 3. Header cropped to exclude the identity strip. The site adds English cues and a visual transcript. |
+| archive.webp and compare.webp | Cropped frames from [Digital Imaging Overview](https://archimed.org/video/Dental/Video/Video_01.mp4) around seconds 46 and 89. |
+| SVG controls and scripts | Original markup, CSS, shaders and browser modules. No third-party JavaScript is shipped. |
+
+The publisher must approve corporate excerpts, clinical imagery and rights before public distribution. Source walkthroughs are public reference material. The site does not redistribute the complete original videos. Keep licence files and public credits with assets. Check any replacement media for identity fields, permissions and unnecessary metadata. Replace both responsive image sizes, retain aspect ratios, update alt text and social previews, and recheck transfer size.
