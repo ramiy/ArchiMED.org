@@ -82,10 +82,10 @@ const lower = [
   ],
 ];
 
-// Groups 0–3 belong to the original mesh. Groups 4–6 use the vessel shader.
-const nerve = 4,
-  vein = 5,
-  artery = 6;
+// Groups 0–3 belong to the original mesh, 4–5 to the implant and 6–8 to the branches.
+const nerve = 6,
+  vein = 7,
+  artery = 8;
 const offset = (p, x, y, z) => [p[0] + x, p[1] + y, p[2] + z];
 const mix = (p, q, t) => p.map((v, i) => v + t * (q[i] - v));
 
@@ -181,9 +181,10 @@ export function jawBranches() {
         }
       }
     }
-    // Finer offshoots along the ascending jaw and above the upper arch.
+    // Route the near-side offshoot below the implant tip.
+    const level = side === 1 ? -1.08 : -1.04;
     path(
-      [lower[4][0], [0.62, -1.04, 0.34], [0.56, -1.04, 0.49], [0.43, -1.12, 0.63], [0.24, -1.24, 0.74]],
+      [lower[4][0], [0.62, level, 0.34], [0.56, level, 0.49], [0.43, -1.12, 0.63], [0.24, -1.24, 0.74]],
       nerve,
       0.008,
       side,

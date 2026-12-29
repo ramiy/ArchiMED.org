@@ -1,6 +1,7 @@
 // BodyParts3D / Anatomography © DBCLS, adapted by OrganUI, repacked here.
 // CC BY-SA 2.1 Japan. See /about/#credits and assets/models/README.md.
 import { jawBranches } from "./jaw-branches.js";
+import { addImplant } from "./jaw-implant.js";
 
 const vertex = `
   attribute vec3 position;
@@ -19,7 +20,7 @@ const vertex = `
     float s=sin(angle.x), c=cos(angle.x), a=cos(angle.y), b=sin(angle.y);
     mat3 rot=mat3(c,b*s,-a*s, 0.,a,b, s,-b*c,a*c);
     point=position;
-    if(group<4.){
+    if(group<6.){
       point/=16000.;
       if(group==0. || group==2.) point.y+=.12;
     }
@@ -27,7 +28,7 @@ const vertex = `
     n=rot*normal;
     depth=eye.z;
     stroke=vec3(0.);
-    if(group>=4.){
+    if(group>=6.){
       // Keep fine branches antialiased even at phone sizes.
       float width=abs(radius)*scale/pixel;
       float edge=sign(radius)*(5.*width+1.5);
@@ -68,7 +69,7 @@ const fragment = `
   void main(){
     if(layer==2. && point.x>0.) discard;
     float nearSide=smoothstep(-.9,.7,depth);
-    if(kind>3.5){
+    if(kind>5.5){
       float r=abs(stroke.x), w=stroke.y;
       // A fine white reflection, a blue edge and a much softer outer glow.
       float core=1.-smoothstep(.06*w,.68*w+.74,r);
@@ -87,12 +88,20 @@ const fragment = `
     float rim=pow(1.-abs(N.z),2.);
     float diffuse=max(dot(N,normalize(vec3(-.45,.75,.65))),0.);
     float reflected=pow(max(dot(N,normalize(vec3(-.25,.4,.9))),0.),28.);
-    if(kind<1.5){
+    if(kind>3.5){
+      vec3 crown=vec3(.96,.30,.01)+vec3(.33,.46,.14)*diffuse+vec3(.42,.63,.38)*rim;
+      vec3 metal=vec3(.77,.32,.02)+vec3(.65,.67,.62)*diffuse+vec3(.56,.57,.49)*rim;
+      vec3 color=kind<4.5 ? crown : metal;
+      gl_FragColor=vec4((color+.43*reflected)*(.58+.42*nearSide),1.);
+    }else if(kind<1.5){
       vec3 color=vec3(.32,.56,.77)+vec3(.54,.39,.22)*diffuse+vec3(.43,.54,.61)*rim;
       color+=.39*reflected;
       gl_FragColor=vec4(color*(.58+.42*nearSide),1.);
     }else{
       float fade=1.-smoothstep(.45,1.23,point.y);
+      // Let the thread highlights show through the nearby bone.
+      float distanceToImplant=length(point-vec3(.52,-.90,.395));
+      fade*=.46+.54*smoothstep(.21,.34,distanceToImplant);
       float web=lattice(point*24.)+.6*lattice(point*46.);
       web*=.62+.30*sin(12.*point.x+6.*sin(4.*point.z)+5.*point.y);
       web*=1.-.48*smoothstep(.7,1.12,abs(point.x));
@@ -113,7 +122,7 @@ async function geometry() {
   }
   const count = new DataView(data).getUint32(0, true);
   if (count !== 30032 || data.byteLength !== 4 + count * 10 + 167526 * 2) throw Error("Model format");
-  return { vertices: new Uint8Array(data, 4, count * 10), faces: new Uint16Array(data, 4 + count * 10) };
+  return addImplant(new Uint8Array(data, 4, count * 10), new Uint16Array(data, 4 + count * 10));
 }
 
 function renderer(gl, mesh) {
@@ -142,6 +151,7 @@ function renderer(gl, mesh) {
   }
   const vertices = upload(gl.ARRAY_BUFFER, mesh.vertices);
   const indices = upload(gl.ELEMENT_ARRAY_BUFFER, mesh.faces);
+  const { toothIndexCount } = mesh;
   const branches = jawBranches();
   const branchCount = branches.faces.length;
   const paths = upload(gl.ARRAY_BUFFER, branches.vertices);
@@ -189,7 +199,7 @@ function renderer(gl, mesh) {
       gl.uniform1f(pixel, 2 / gl.canvas.height);
       gl.uniform1f(layer, view);
       gl.disable(gl.BLEND);
-      gl.drawElements(gl.TRIANGLES, 119232, gl.UNSIGNED_SHORT, 0);
+      gl.drawElements(gl.TRIANGLES, toothIndexCount, gl.UNSIGNED_SHORT, 0);
       if (view !== 1) {
         gl.enable(gl.BLEND);
         gl.blendFuncSeparate(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA, gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
@@ -198,7 +208,7 @@ function renderer(gl, mesh) {
         gl.enable(gl.STENCIL_TEST);
         gl.stencilFunc(gl.ALWAYS, 1, 1);
         gl.stencilOp(gl.KEEP, gl.KEEP, gl.REPLACE);
-        gl.drawElements(gl.TRIANGLES, 48294, gl.UNSIGNED_SHORT, 119232 * 2);
+        gl.drawElements(gl.TRIANGLES, 48294, gl.UNSIGNED_SHORT, toothIndexCount * 2);
         gl.stencilFunc(gl.EQUAL, 1, 1);
         gl.disable(gl.CULL_FACE);
         gl.disable(gl.DEPTH_TEST);
@@ -317,7 +327,11 @@ export async function openModel(root) {
     if (!frame && visible) frame = requestAnimationFrame(render);
   }
   function message() {
-    const detail = layer === 1 ? "Teeth only" : names[layer] + " with nerves and blood vessels";
+    const detail = [
+      "Full jaw with an amber dental implant, nerves and blood vessels",
+      "Teeth only, including an amber dental implant",
+      "Half section with nerves and blood vessels",
+    ][layer];
     canvas.setAttribute(
       "aria-label",
       "Illustrative 3D jaw model. " + detail + ". Use the controls below or drag to rotate.",
