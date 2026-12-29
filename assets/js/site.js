@@ -32,14 +32,27 @@ for (const type of ["click", "focusin"]) {
 const dialog = document.querySelector("dialog");
 if (dialog?.showModal) {
   const video = dialog.querySelector("video");
-  document.querySelectorAll(".watch").forEach((link) =>
+  const title = dialog.querySelector(".movie-head strong");
+  document.querySelectorAll(".watch, .lesson").forEach((link) =>
     link.addEventListener("click", (event) => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
+      if (link.classList.contains("lesson")) {
+        const group = link.closest(".lessons").querySelector("h3").textContent;
+        title.textContent = group + " · " + link.textContent.trim();
+        video.src = link.href;
+      }
       dialog.showModal();
       video.play().catch(() => {}); // Native controls remain available if playback needs a gesture.
     }),
   );
-  dialog.addEventListener("close", () => video.pause());
+  dialog.addEventListener("close", () => {
+    video.pause();
+    if (video.hasAttribute("src")) {
+      video.removeAttribute("src");
+      video.load();
+    }
+  });
   dialog.addEventListener("click", (event) => {
     if (event.target === dialog) dialog.close();
   });
