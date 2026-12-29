@@ -3,8 +3,9 @@
 urlset {
   display: flex;
   flex-direction: column;
-  min-height: 100vh;
-  padding: clamp(1.25rem, 5vw, 4rem) max(5vw, (100vw - 58rem) / 2);
+  min-block-size: 100vb;
+  padding-block: clamp(1.25rem, 5vi, 4rem);
+  padding-inline: max(5vi, (100vi - 58rem) / 2);
   background: radial-gradient(ellipse at top right, #0d3662, transparent 60%), var(--navy);
 }
 
@@ -12,7 +13,7 @@ urlset::before {
   order: -2;
   content: "ArchiMED";
   display: block;
-  padding-left: 3rem;
+  padding-inline-start: 3rem;
   background: url("../images/mark.svg") left center / 2.25rem no-repeat;
   color: white;
   font-size: 1.75rem;
@@ -25,7 +26,7 @@ urlset::after {
   content: "XML sitemap";
   display: block;
   color: var(--cyan);
-  font-size: clamp(2rem, 5vw, 3.65rem);
+  font-size: clamp(2rem, 5vi, 3.65rem);
   font-weight: 600;
   letter-spacing: -.052em;
   margin-block: 1.5rem;
@@ -34,15 +35,17 @@ urlset::after {
 url {
   display: block;
   background: white;
-  padding-inline: clamp(1rem, 4vw, 2.5rem);
+  padding-inline: clamp(1rem, 4vi, 2.5rem);
 }
 
 url:first-child {
-  border-radius: var(--radius) var(--radius) 0 0;
+  border-start-start-radius: var(--radius);
+  border-start-end-radius: var(--radius);
 }
 
 url:last-child {
-  border-radius: 0 0 var(--radius) var(--radius);
+  border-end-start-radius: var(--radius);
+  border-end-end-radius: var(--radius);
 }
 
 loc {
@@ -53,5 +56,5 @@ loc {
 }
 
 url + url loc {
-  border-top: 1px solid var(--line);
+  border-block-start: 1px solid var(--line);
 }
