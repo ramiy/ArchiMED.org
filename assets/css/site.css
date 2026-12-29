@@ -656,9 +656,18 @@ a.scroll:hover {
 .intro h1 {
   max-width: 21ch;
 }
-.feature-img {
-  width: 100%;
-  border-radius: var(--radius);
+.intro .volume {
+  object-fit: contain;
+  inset: 3% 12.4%;
+  width: 75.2%;
+  height: 94%;
+  mask-image:
+    linear-gradient(transparent, black 7% 93%, transparent),
+    linear-gradient(90deg, transparent, black 5% 95%, transparent);
+}
+.intro-grid > .viewport {
+  width: min(100%, 560px);
+  justify-self: center;
 }
 .section,
 .cta {

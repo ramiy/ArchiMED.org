@@ -116,7 +116,7 @@ Orient visitors with a single heading, short definition and direct next steps. K
 
 **Label** Imaging software
 
-**Assets** reconstruction.webp
+**Assets** hero-archimed-suite.webp
 
 - Acquire X-rays, review a 3D study and find earlier exams in a single patient archive. ArchiMED Suite 5 brings these tasks together on your workstation.
 
@@ -191,7 +191,7 @@ Orient visitors with a single heading, short definition and direct next steps. K
 
 **Label** Solutions
 
-**Assets** dental.webp
+**Assets** hero-dental-imaging.webp
 
 - From a single intraoral X-ray to a complete 3D study, review each exam in the context of the patient’s imaging history.
 
@@ -251,7 +251,7 @@ Orient visitors with a single heading, short definition and direct next steps. K
 
 **Label** Solutions
 
-**Assets** veterinary.webp
+**Assets** hero-veterinary-imaging.webp
 
 - ArchiMED Suite Vet gives veterinary teams dedicated workflows for intraoral exams and total body radiography.
 
@@ -307,7 +307,7 @@ Orient visitors with a single heading, short definition and direct next steps. K
 
 **Label** ArchiMED 3D module
 
-**Assets** volume.webp
+**Assets** hero-3d-imaging.webp
 
 - Import CT or cone beam computed tomography (CBCT) studies and explore a volume from several perspectives. The interactive jaw is an illustration. Watch the overview to see the software itself.
 
@@ -367,6 +367,8 @@ Orient visitors with a single heading, short definition and direct next steps. K
 
 **Label** Technical reference
 
+**Assets** hero-technology.webp
+
 - Plan your imaging workflow around the devices, file formats and network services your clinic uses.
 
 **Links** System requirements (#requirements) · Get support (/support/)
@@ -423,6 +425,8 @@ Close with a clear inquiry path on a contrasting navy surface. The action remain
 Orient visitors with a single heading, short definition and direct next steps. Keep all text visible on load. Include the breadcrumb on internal pages.
 
 **Label** Resource library
+
+**Assets** hero-resources.webp
 
 - Find your software edition, open a manual in your language or jump to a video for a specific task.
 
@@ -484,6 +488,8 @@ Orient visitors with a single heading, short definition and direct next steps. K
 
 **Label** Technical support
 
+**Assets** hero-support.webp
+
 - Find setup instructions and troubleshooting steps for ArchiMED Suite, or contact Digital Imaging about your installation.
 
 **Links** Email support (mailto) · Browse resources (/resources/)
@@ -542,6 +548,8 @@ Orient visitors with a single heading, short definition and direct next steps. K
 
 **Label** About us
 
+**Assets** hero-about.webp
+
 - Based in Nichelino, near Turin, Italy, we develop ArchiMED Suite for dental and veterinary imaging professionals.
 
 **Links** Get in touch (/contact/) · See our software (/archimed-suite/)
@@ -586,6 +594,8 @@ Distinguish generated scenes from software footage. Preserve source and licence 
 Orient visitors with a single heading, short definition and direct next steps. Keep all text visible on load. Include the breadcrumb on internal pages.
 
 **Label** Digital Imaging S.r.l.
+
+**Assets** hero-contact.webp
 
 - Tell us which software edition or device you’re asking about. For your privacy, please leave out patient details, clinical images and passwords.
 
@@ -635,6 +645,8 @@ Orient visitors with a single heading, short definition and direct next steps. K
 
 **Label** Website information
 
+**Assets** hero-privacy.webp
+
 - This notice describes visits to the ArchiMED corporate website. Questions about how a clinic handles its records should go to the clinic directly.
 
 ### When you visit
@@ -668,6 +680,8 @@ Orient visitors with a single heading, short definition and direct next steps. K
 
 **Label** Website information
 
+**Assets** hero-accessibility.webp
+
 - Our accessibility target is WCAG 2.2 Level AA. Please tell us if a page, document or interaction creates a barrier.
 
 **Links** Report a barrier (mailto)
@@ -700,6 +714,8 @@ Use divided rows to explain individual tasks and route readers to the relevant r
 Orient visitors with a single heading, short definition and direct next steps. Keep all text visible on load. Include the breadcrumb on internal pages.
 
 **Label** Site directory
+
+**Assets** hero-sitemap.webp
 
 - Browse our software, find a guide or contact Digital Imaging.
 
@@ -735,6 +751,8 @@ Group text links by destination. Keep links underlined and reachable by keyboard
 Orient visitors with a single heading, short definition and direct next steps. Keep all text visible on load. Include the breadcrumb on internal pages.
 
 **Label** Error 404
+
+**Assets** hero-404.webp
 
 - This address may have changed. Return to the homepage or go straight to the software manuals and tutorials.
 
