@@ -426,7 +426,7 @@ Close with a clear inquiry path on a contrasting navy surface. The action remain
 
 **Assets** hero-resources.webp
 
-- Choose your software and language to open the user manual in English or Italian. Save a PDF copy for offline reference.
+- Choose your software and language to open the PDF user manual in English or Italian.
 
 **Links** Browse manuals (#manuals) · Video tutorials (/video-tutorials/)
 
@@ -472,7 +472,7 @@ Resolve practical questions with independent native disclosure controls alongsid
 
 **Assets** hero-video-tutorials.webp
 
-- Explore 48 tutorials for dental and veterinary teams. Find a lesson on image acquisition, 3D views, patient records or printing.
+- Find lessons on image acquisition, 3D views, patient records or printing for dental and veterinary teams.
 
 **Links** Browse tutorials (#tutorials) · Manuals (/manuals/)
 

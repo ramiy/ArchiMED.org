@@ -656,6 +656,7 @@ a.scroll:hover {
 .intro h1 {
   max-width: 21ch;
 }
+.hero .volume,
 .intro .volume {
   object-fit: contain;
   inset: 3% 12.4%;
@@ -999,7 +1000,9 @@ footer {
   width: fit-content;
   padding: 0.35em 0;
 }
-.footlinks a:not(.logo):hover {
+.footlinks a:not(.logo):hover,
+.footlinks a:not(.logo)[aria-current="page"],
+.legal a[aria-current="page"] {
   color: var(--cyan);
 }
 .legal {

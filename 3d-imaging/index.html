@@ -16,11 +16,11 @@
       property="og:description"
       content="Explore the 3D module for CT and CBCT studies. Learn how axial views, panoramic reconstructions and cross sections work together.">
     <meta property="og:url" content="https://www.archimed.org/3d-imaging/">
-    <meta property="og:image" content="https://www.archimed.org/assets/images/hero-3d-imaging.webp">
+    <meta property="og:image" content="https://www.archimed.org/assets/images/hero-3d-imaging.webp?v=3">
     <meta name="twitter:card" content="summary_large_image">
-    <link rel="icon" type="image/svg+xml" href="/assets/images/mark.svg">
+    <link rel="icon" type="image/svg+xml" href="/assets/images/mark.svg?v=2">
     <link rel="preload" href="/assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="/assets/css/site.css">
+    <link rel="stylesheet" href="/assets/css/site.css?v=4">
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -96,7 +96,7 @@
     <header class="mast" aria-label="ArchiMED">
       <div class="wrap bar">
         <a class="logo" href="/" aria-label="ArchiMED home">
-          <img src="/assets/images/mark.svg" alt="" width="40" height="40">
+          <img src="/assets/images/mark.svg?v=2" alt="" width="40" height="40">
           Archi<span>MED</span>
         </a>
         <button
@@ -242,12 +242,27 @@
               <p class="eyebrow">ArchiMED 3D module</p>
               <h1 id="page-title">3D dental imaging</h1>
               <p class="lead">
-                Import CT or cone beam computed tomography (CBCT) studies and explore a volume from several
-                perspectives. The interactive jaw is an illustration. Watch the overview to see the software
-                itself.
+                Import CT or cone beam computed tomography (CBCT) studies and explore the dental arch in 3D.
               </p>
               <div class="actions">
-                <a href="/assets/media/volume-tour.mp4" class="watch">
+                <a class="button" href="/contact/">
+                  Ask about 3D
+                  <svg
+                    aria-hidden="true"
+                    class="icon right"
+                    width="22"
+                    height="22"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M4 12h16m-7-7 7 7-7 7" />
+                  </svg>
+                </a>
+                <a class="textlink watch" href="/assets/media/volume-tour.mp4">
                   <span>
                     <svg
                       aria-hidden="true"
@@ -266,23 +281,6 @@
                   </span>
                   Watch overview
                 </a>
-                <a class="textlink" href="/contact/">
-                  Ask about 3D
-                  <svg
-                    aria-hidden="true"
-                    class="icon right"
-                    width="22"
-                    height="22"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    stroke="currentColor"
-                    stroke-width="1.7"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M4 12h16m-7-7 7 7-7 7" />
-                  </svg>
-                </a>
               </div>
               <noscript>
                 <details class="transcript">
@@ -295,168 +293,17 @@
                 </details>
               </noscript>
             </div>
-            <div class="viewer">
-              <div class="viewport">
-                <div class="ticks" aria-hidden="true"></div>
-                <img
-                  class="volume"
-                  src="/assets/images/hero-3d-imaging.webp"
-                  width="627"
-                  height="627"
-                  alt="A dental arch intersected by a cross-sectional plane"
-                  fetchpriority="high">
-                <canvas
-                  hidden
-                  aria-label="Illustrative 3D jaw model. Use the controls below or drag to rotate."
-                  role="img"
-                ></canvas>
-                <span class="sweep"></span>
-                <span class="coordinate" aria-hidden="true"></span>
-              </div>
-              <div class="controls">
-                <button type="button" class="launch" hidden>
-                  <svg
-                    aria-hidden="true"
-                    class="icon cube"
-                    width="22"
-                    height="22"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    stroke="currentColor"
-                    stroke-width="1.7"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10" />
-                  </svg>
-                  Explore in 3D
-                </button>
-                <div class="toolset" hidden role="group" aria-label="3D model controls">
-                  <button type="button" data-action="left" aria-label="Rotate left" title="Rotate left">
-                    <svg
-                      aria-hidden="true"
-                      class="icon left"
-                      width="22"
-                      height="22"
-                      fill="none"
-                      viewBox="0 0 24 24"
-                      stroke="currentColor"
-                      stroke-width="1.7"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M20 12H4m7 7-7-7 7-7" />
-                    </svg>
-                  </button>
-                  <button type="button" data-action="right" aria-label="Rotate right" title="Rotate right">
-                    <svg
-                      aria-hidden="true"
-                      class="icon right"
-                      width="22"
-                      height="22"
-                      fill="none"
-                      viewBox="0 0 24 24"
-                      stroke="currentColor"
-                      stroke-width="1.7"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M4 12h16m-7-7 7 7-7 7" />
-                    </svg>
-                  </button>
-                  <button
-                    type="button"
-                    data-action="layers"
-                    aria-label="Change imaging layer"
-                    title="Change imaging layer"
-                  >
-                    <svg
-                      aria-hidden="true"
-                      class="icon layers"
-                      width="22"
-                      height="22"
-                      fill="none"
-                      viewBox="0 0 24 24"
-                      stroke="currentColor"
-                      stroke-width="1.7"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="m2 7 10-5 10 5-10 5zm0 5 10 5 10-5M2 17l10 5 10-5" />
-                    </svg>
-                  </button>
-                  <button type="button" data-action="plus" aria-label="Zoom in" title="Zoom in">
-                    <svg
-                      aria-hidden="true"
-                      class="icon plus"
-                      width="22"
-                      height="22"
-                      fill="none"
-                      viewBox="0 0 24 24"
-                      stroke="currentColor"
-                      stroke-width="1.7"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M4 12h16M12 4v16" />
-                    </svg>
-                  </button>
-                  <button type="button" data-action="minus" aria-label="Zoom out" title="Zoom out">
-                    <svg
-                      aria-hidden="true"
-                      class="icon minus"
-                      width="22"
-                      height="22"
-                      fill="none"
-                      viewBox="0 0 24 24"
-                      stroke="currentColor"
-                      stroke-width="1.7"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M4 12h16" />
-                    </svg>
-                  </button>
-                  <button type="button" data-action="rotate" aria-label="Reset view" title="Reset view">
-                    <svg
-                      aria-hidden="true"
-                      class="icon rotate"
-                      width="22"
-                      height="22"
-                      fill="none"
-                      viewBox="0 0 24 24"
-                      stroke="currentColor"
-                      stroke-width="1.7"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M4 11a8 8 0 1 1 2 7M4 4v7h7" />
-                    </svg>
-                  </button>
-                  <button
-                    type="button"
-                    data-action="close"
-                    aria-label="Close 3D model"
-                    title="Close 3D model"
-                  >
-                    <svg
-                      aria-hidden="true"
-                      class="icon close"
-                      width="22"
-                      height="22"
-                      fill="none"
-                      viewBox="0 0 24 24"
-                      stroke="currentColor"
-                      stroke-width="1.7"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M5 5l14 14M5 19 19 5" />
-                    </svg>
-                  </button>
-                </div>
-                <span class="model-note" role="status"></span>
-              </div>
+            <div class="viewport">
+              <div class="ticks" aria-hidden="true"></div>
+              <img
+                class="volume"
+                src="/assets/images/hero-3d-imaging.webp?v=3"
+                srcset="/assets/images/hero-3d-imaging-small.webp?v=3 768w, /assets/images/hero-3d-imaging.webp?v=3 1402w"
+                sizes="(max-width: 760px) 93vw, 47vw"
+                width="1402"
+                height="1402"
+                alt="Illustration of an upper and lower jaw showing tooth roots through translucent bone"
+                fetchpriority="high">
             </div>
           </div>
         </div>
@@ -570,32 +417,6 @@
               </p>
             </details>
 
-            <details>
-              <summary>
-                <h3>Can I isolate the teeth in this illustration?</h3>
-              </summary>
-              <p>
-                Open the 3D viewer and select Change imaging layer. The educational model is separate from the
-                clinical software.
-                <a class="textlink" href="/about/#credits">
-                  View model credits
-                  <svg
-                    aria-hidden="true"
-                    class="icon right"
-                    width="22"
-                    height="22"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    stroke="currentColor"
-                    stroke-width="1.7"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M4 12h16m-7-7 7 7-7 7" />
-                  </svg>
-                </a>
-              </p>
-            </details>
           </div>
         </div>
       </section>
@@ -634,7 +455,7 @@
         <nav class="footlinks" aria-label="Footer">
           <div>
             <a class="logo" href="/" aria-label="ArchiMED home">
-              <img src="/assets/images/mark.svg" alt="" width="40" height="40">
+              <img src="/assets/images/mark.svg?v=2" alt="" width="40" height="40">
               Archi<span>MED</span>
             </a>
             <p>Imaging software for healthcare professionals.</p>
@@ -642,7 +463,7 @@
           <div>
             <strong>Software</strong>
             <a href="/archimed-suite/">ArchiMED Suite</a>
-            <a href="/3d-imaging/">3D imaging</a>
+            <a href="/3d-imaging/" aria-current="page">3D imaging</a>
             <a href="/technology/">Features &amp; technology</a>
           </div>
           <div>
