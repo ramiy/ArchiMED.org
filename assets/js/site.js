@@ -128,19 +128,24 @@ if ("IntersectionObserver" in window) {
   });
   document.querySelectorAll(".section h2,.specialties a,.showcase img").forEach((el) => reveal.observe(el));
 }
-if (viewer || flow) {
+const scanTarget = viewer || document.querySelector(".intro .viewport");
+if (scanTarget || flow) {
   let busy = false;
   function draw() {
     busy = false;
     if (reduced.matches) {
-      viewer?.style.removeProperty("--power");
+      scanTarget?.style.removeProperty("--power");
       return;
     }
-    if (viewer) {
-      const rect = viewer.getBoundingClientRect();
-      const amount = Math.min(1, Math.max(0, scrollY / rect.height));
-      viewer.style.setProperty("--scan", 63 - amount * 50 + "%");
-      viewer.style.setProperty("--power", Math.sin(amount * Math.PI));
+    if (scanTarget) {
+      const rect = scanTarget.getBoundingClientRect();
+      const viewport = scanTarget.querySelector(".viewport") || scanTarget;
+      const image = viewport.getBoundingClientRect();
+      const visibleDistance = image.top + scrollY + image.height * 0.13;
+      const scrollDistance = Math.min(rect.height, visibleDistance, document.documentElement.scrollHeight - innerHeight);
+      const amount = scrollDistance > 0 ? Math.min(1, Math.max(0, scrollY / scrollDistance)) : 0;
+      scanTarget.style.setProperty("--scan", 63 - amount * 50 + "%");
+      scanTarget.style.setProperty("--power", Math.sin(amount * Math.PI));
     }
     if (flow && automatic && document.body.clientWidth > 760) {
       const y = flow.getBoundingClientRect().top;
