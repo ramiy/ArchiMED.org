@@ -647,7 +647,7 @@ Use divided rows to explain individual tasks and route readers to the relevant r
 
 ### Digital Imaging S.r.l.
 
-Show three direct destinations with descriptive link text and decorative icons. Use a vertical list at smaller widths.
+Show four direct destinations with descriptive link text and decorative icons. Use a vertical list at smaller widths.
 
 **Label** Company details
 
@@ -655,10 +655,12 @@ Show three direct destinations with descriptive link text and decorative icons. 
 - info@digitalimaging.it
 - Telephone
 - +39 011 6056962
+- Fax
+- +39 011 6057987
 - Office in Italy
 - Via Vittorio Alfieri 12/A/B 10042 Nichelino (Turin), Italy
 
-**Links** Email info@digitalimaging.it (mailto) · Telephone +39 011 6056962 (tel) · Office in Italy Via Vittorio Alfieri 12/A/B 10042 Nichelino (Turin), Italy (https)
+**Links** Email info@digitalimaging.it (mailto) · Telephone +39 011 6056962 (tel) · Fax +39 011 6057987 (tel) · Office in Italy Via Vittorio Alfieri 12/A/B 10042 Nichelino (Turin), Italy (https)
 
 ## /privacy/
 

@@ -851,6 +851,9 @@ th {
   grid-template-columns: repeat(3, 1fr);
   gap: 3%;
 }
+.quick.contacts {
+  grid-template-columns: repeat(4, 1fr);
+}
 .quick a {
   position: relative;
   padding-block: 32px;
@@ -1330,7 +1333,8 @@ video {
   .specs svg {
     inline-size: 22px;
   }
-  .quick {
+  .quick,
+  .quick.contacts {
     grid-template-columns: 1fr;
     gap: 0;
   }
