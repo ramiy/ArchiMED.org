@@ -3,19 +3,14 @@ const toggle = document.querySelector(".toggle");
 const menus = [...nav.querySelectorAll("details")];
 const reduced = matchMedia("(prefers-reduced-motion: reduce)");
 
-function closeMenus(except) {
-  for (const menu of menus) if (menu !== except) menu.open = false;
+function closeMenus() {
+  for (const menu of menus) menu.open = false;
 }
 function setMenu(open) {
   toggle.setAttribute("aria-expanded", String(open));
   if (!open) closeMenus();
 }
 toggle.addEventListener("click", () => setMenu(toggle.getAttribute("aria-expanded") !== "true"));
-menus.forEach((menu) =>
-  menu.addEventListener("toggle", () => {
-    if (menu.open) closeMenus(menu);
-  }),
-);
 document.addEventListener("keydown", (event) => {
   if (event.key !== "Escape") return;
   const active = menus.find((menu) => menu.open);
@@ -101,10 +96,6 @@ for (const step of steps) {
   step.querySelector("summary").addEventListener("click", (event) => {
     automatic = false;
     if (step.open) event.preventDefault();
-    else
-      steps.forEach((other) => {
-        if (step !== other) other.open = false;
-      });
   });
 }
 
