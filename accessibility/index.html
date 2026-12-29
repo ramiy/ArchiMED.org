@@ -1,127 +1,405 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Accessibility Statement | ArchiMED</title>
-<meta name="description" content="Learn about keyboard navigation, the alternative to the 3D model, video descriptions and ways to report an accessibility issue.">
-<link rel="canonical" href="https://www.archimed.org/accessibility/">
-<meta name="theme-color" content="#041224">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="ArchiMED">
-<meta property="og:title" content="Accessibility Statement | ArchiMED">
-<meta property="og:description" content="Learn about keyboard navigation, the alternative to the 3D model, video descriptions and ways to report an accessibility issue.">
-<meta property="og:url" content="https://www.archimed.org/accessibility/">
-<meta property="og:image" content="https://www.archimed.org/assets/images/volume.webp">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/svg+xml" href="/assets/images/mark.svg">
-<link rel="preload" href="/assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Organization",
-      "@id": "https://www.archimed.org/#organization",
-      "name": "Digital Imaging S.r.l.",
-      "url": "https://www.archimed.org/",
-      "telephone": "+390116056962",
-      "email": "info@digitalimaging.it",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Via Vittorio Alfieri 12/A/B",
-        "addressLocality": "Nichelino",
-        "postalCode": "10042",
-        "addressCountry": "IT"
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Accessibility Statement | ArchiMED</title>
+    <meta
+      name="description"
+      content="Learn about keyboard navigation, the alternative to the 3D model, video descriptions and ways to report an accessibility issue.">
+    <link rel="canonical" href="https://www.archimed.org/accessibility/">
+    <meta name="theme-color" content="#041224">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="ArchiMED">
+    <meta property="og:title" content="Accessibility Statement | ArchiMED">
+    <meta
+      property="og:description"
+      content="Learn about keyboard navigation, the alternative to the 3D model, video descriptions and ways to report an accessibility issue.">
+    <meta property="og:url" content="https://www.archimed.org/accessibility/">
+    <meta property="og:image" content="https://www.archimed.org/assets/images/volume.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/svg+xml" href="/assets/images/mark.svg">
+    <link rel="preload" href="/assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/css/site.css">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://www.archimed.org/#organization",
+            "name": "Digital Imaging S.r.l.",
+            "url": "https://www.archimed.org/",
+            "telephone": "+390116056962",
+            "email": "info@digitalimaging.it",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Via Vittorio Alfieri 12/A/B",
+              "addressLocality": "Nichelino",
+              "postalCode": "10042",
+              "addressCountry": "IT"
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.archimed.org/#site",
+            "name": "ArchiMED",
+            "url": "https://www.archimed.org/",
+            "publisher": {
+              "@id": "https://www.archimed.org/#organization"
+            }
+          },
+          {
+            "@type": "WebPage",
+            "name": "Accessibility Statement | ArchiMED",
+            "url": "https://www.archimed.org/accessibility/",
+            "description": "Learn about keyboard navigation, the alternative to the 3D model, video descriptions and ways to report an accessibility issue.",
+            "isPartOf": {
+              "@id": "https://www.archimed.org/#site"
+            },
+            "inLanguage": "en"
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://www.archimed.org/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Accessibility",
+                "item": "https://www.archimed.org/accessibility/"
+              }
+            ]
+          }
+        ]
       }
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://www.archimed.org/#site",
-      "name": "ArchiMED",
-      "url": "https://www.archimed.org/",
-      "publisher": {
-        "@id": "https://www.archimed.org/#organization"
-      }
-    },
-    {
-      "@type": "WebPage",
-      "name": "Accessibility Statement | ArchiMED",
-      "url": "https://www.archimed.org/accessibility/",
-      "description": "Learn about keyboard navigation, the alternative to the 3D model, video descriptions and ways to report an accessibility issue.",
-      "isPartOf": {
-        "@id": "https://www.archimed.org/#site"
-      },
-      "inLanguage": "en"
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://www.archimed.org/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Accessibility",
-          "item": "https://www.archimed.org/accessibility/"
-        }
-      ]
-    }
-  ]
-}
-</script>
-<script type="module" src="/assets/js/site.js"></script>
-</head>
-<body class="accessibility">
-<a class="skip" href="#main">Skip to content</a>
-<header class="mast">
-<div class="wrap bar">
-<a class="logo" href="/" aria-label="ArchiMED home"><img src="/assets/images/mark.svg" alt="" width="40" height="40">Archi<span>MED</span></a>
-<button class="toggle" hidden aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg aria-hidden="true" class="icon menu" width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg aria-hidden="true" class="icon close" width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"/></svg></button>
-<nav aria-label="Primary" id="nav">
-<details><summary>Software<svg aria-hidden="true" class="icon down" width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div><a href="/archimed-suite/">ArchiMED Suite</a><a href="/3d-imaging/">3D imaging</a><a href="/technology/">Features & technology</a></div></details>
+    </script>
+    <script type="module" src="/assets/js/site.js"></script>
+  </head>
+  <body class="accessibility">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="mast">
+      <div class="wrap bar">
+        <a class="logo" href="/" aria-label="ArchiMED home">
+          <img src="/assets/images/mark.svg" alt="" width="40" height="40">
+          Archi<span>MED</span>
+        </a>
+        <button
+          type="button"
+          class="toggle"
+          hidden
+          aria-expanded="false"
+          aria-controls="nav"
+          aria-label="Menu"
+        >
+          <svg
+            aria-hidden="true"
+            class="icon menu"
+            width="22"
+            height="22"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M3 6h18M3 12h18M3 18h18" /></svg
+          ><svg
+            aria-hidden="true"
+            class="icon close"
+            width="22"
+            height="22"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M5 5l14 14M5 19 19 5" />
+          </svg>
+        </button>
+        <nav aria-label="Primary" id="nav">
+          <details>
+            <summary>
+              Software
+              <svg
+                aria-hidden="true"
+                class="icon down"
+                width="22"
+                height="22"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <div>
+              <a href="/archimed-suite/">ArchiMED Suite</a>
+              <a href="/3d-imaging/">3D imaging</a>
+              <a href="/technology/">Features &amp; technology</a>
+            </div>
+          </details>
 
-<details><summary>Solutions<svg aria-hidden="true" class="icon down" width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div><a href="/dental-imaging/">Dental imaging</a><a href="/veterinary-imaging/">Veterinary imaging</a></div></details>
+          <details>
+            <summary>
+              Solutions
+              <svg
+                aria-hidden="true"
+                class="icon down"
+                width="22"
+                height="22"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <div>
+              <a href="/dental-imaging/">Dental imaging</a>
+              <a href="/veterinary-imaging/">Veterinary imaging</a>
+            </div>
+          </details>
 
-<details><summary>Resources<svg aria-hidden="true" class="icon down" width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div><a href="/resources/">Manuals & guides</a><a href="/resources/#tutorials">Video tutorials</a><a href="/support/">Support</a></div></details>
-<a href="/support/">Support</a><a href="/about/">About us</a></nav>
-<a class="contact" href="/contact/">Contact us<svg aria-hidden="true" class="icon up" width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></header>
-<main id="main">
+          <details>
+            <summary>
+              Resources
+              <svg
+                aria-hidden="true"
+                class="icon down"
+                width="22"
+                height="22"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <div>
+              <a href="/resources/">Manuals &amp; guides</a>
+              <a href="/resources/#tutorials">Video tutorials</a>
+              <a href="/support/">Support</a>
+            </div>
+          </details>
+          <a href="/support/">Support</a>
+          <a href="/about/">About us</a>
+        </nav>
+        <a class="contact" href="/contact/">
+          Contact us
+          <svg
+            aria-hidden="true"
+            class="icon up"
+            width="22"
+            height="22"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M5 19 19 5M6 5h13v13" />
+          </svg>
+        </a>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <section class="intro dark">
+        <div class="wrap">
+          <nav class="crumb" aria-label="Breadcrumb">
+            <a href="/">Home</a>
+            /
+            <span aria-current="page">Accessibility</span>
+          </nav>
+          <div class="intro-grid">
+            <div>
+              <p class="eyebrow">Website information</p>
+              <h1>Accessibility</h1>
+              <p class="lead">
+                Our accessibility target is WCAG 2.2 Level AA. Please tell us if a page, document or
+                interaction creates a barrier.
+              </p>
+              <div class="actions">
+                <a
+                  class="button"
+                  href="mailto:info@digitalimaging.it?subject=ArchiMED%20accessibility%20feedback"
+                >
+                  Report a barrier
+                  <svg
+                    aria-hidden="true"
+                    class="icon up"
+                    width="22"
+                    height="22"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 19 19 5M6 5h13v13" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
-<section class="intro dark">
-<div class="wrap"><nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> / <span aria-current="page">Accessibility</span></nav><div class="intro-grid "><div><p class="eyebrow">Website information</p>
-<h1>Accessibility</h1><p class="lead">Our accessibility target is WCAG 2.2 Level AA. Please tell us if a page, document or interaction creates a barrier.</p>
-<div class="actions"><a class="button" href="mailto:info@digitalimaging.it?subject=ArchiMED%20accessibility%20feedback">Report a barrier<svg aria-hidden="true" class="icon up" width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></div></div></div></section>
+      <section class="section">
+        <div class="wrap">
+          <p class="eyebrow">Using the site</p>
+          <h2>Access options</h2>
 
-<section class="section ">
-<div class="wrap"><p class="eyebrow">Using the site</p>
-<h2>Access options</h2>
+          <div class="rows">
+            <article>
+              <h3>Keyboard navigation</h3>
+              <div>
+                <p>
+                  Use Tab to move between links and buttons. Use Enter or Space to open menus. Escape closes
+                  an open menu or the video dialog. A skip link takes you directly to the page content.
+                </p>
+                <a class="textlink" href="/sitemap/">
+                  Browse the sitemap
+                  <svg
+                    aria-hidden="true"
+                    class="icon right"
+                    width="22"
+                    height="22"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M4 12h16m-7-7 7 7-7 7" />
+                  </svg>
+                </a>
+              </div>
+            </article>
 
-<div class="rows">
-<article>
-<h3>Keyboard navigation</h3><div><p>Use Tab to move between links and buttons. Use Enter or Space to open menus. Escape closes an open menu or the video dialog. A skip link takes you directly to the page content.</p><a class="textlink" href="/sitemap/">Browse the sitemap<svg aria-hidden="true" class="icon right" width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div></article>
+            <article>
+              <h3>Motion and 3D</h3>
+              <div>
+                <p>
+                  Turn on reduced motion in your operating system for static transitions. The illustration
+                  stays visible until you open the optional 3D viewer. Rotation, layers and zoom have button
+                  alternatives to dragging.
+                </p>
+                <a class="textlink" href="/3d-imaging/">
+                  Read the 3D description
+                  <svg
+                    aria-hidden="true"
+                    class="icon right"
+                    width="22"
+                    height="22"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M4 12h16m-7-7 7 7-7 7" />
+                  </svg>
+                </a>
+              </div>
+            </article>
 
-<article>
-<h3>Motion and 3D</h3><div><p>Turn on reduced motion in your operating system for static transitions. The illustration stays visible until you open the optional 3D viewer. Rotation, layers and zoom have button alternatives to dragging.</p><a class="textlink" href="/3d-imaging/">Read the 3D description<svg aria-hidden="true" class="icon right" width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div></article>
+            <article>
+              <h3>Videos and documents</h3>
+              <div>
+                <p>
+                  The on-site walkthrough has English text cues and a visual transcript. Some legacy videos
+                  and PDF manuals may lack captions, tags or equivalent descriptions. Send us the title and
+                  the format you need.
+                </p>
+                <a
+                  class="textlink"
+                  href="mailto:info@digitalimaging.it?subject=ArchiMED%20accessible%20format"
+                >
+                  Request another format
+                  <svg
+                    aria-hidden="true"
+                    class="icon up"
+                    width="22"
+                    height="22"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 19 19 5M6 5h13v13" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
 
-<article>
-<h3>Videos and documents</h3><div><p>The on-site walkthrough has English text cues and a visual transcript. Some legacy videos and PDF manuals may lack captions, tags or equivalent descriptions. Send us the title and the format you need.</p><a class="textlink" href="mailto:info@digitalimaging.it?subject=ArchiMED%20accessible%20format">Request another format<svg aria-hidden="true" class="icon up" width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></article>
-</div></div></section>
-</main>
-
-<footer>
-<div class="wrap">
-<div class="footlinks"><div><a class="logo" href="/" aria-label="ArchiMED home"><img src="/assets/images/mark.svg" alt="" width="40" height="40">Archi<span>MED</span></a><p>Imaging software for healthcare professionals.</p></div><div><strong>Software</strong><a href="/archimed-suite/">ArchiMED Suite</a><a href="/3d-imaging/">3D imaging</a><a href="/technology/">Features & technology</a></div>
-<div><strong>Solutions</strong><a href="/dental-imaging/">Dental imaging</a><a href="/veterinary-imaging/">Veterinary imaging</a></div>
-<div><strong>Learn & support</strong><a href="/resources/">Resources</a><a href="/resources/#tutorials">Video tutorials</a><a href="/support/">Support</a></div>
-<div><strong>Company</strong><a href="/about/">About us</a><a href="/contact/">Contact us</a></div>
-</div>
-<div class="legal"><span>© Digital Imaging S.r.l.</span><a href="/privacy/">Privacy & cookies</a><a href="/accessibility/">Accessibility</a><a href="/sitemap/">Sitemap</a></div></div></footer>
-
-</body>
+    <footer>
+      <div class="wrap">
+        <div class="footlinks">
+          <div>
+            <a class="logo" href="/" aria-label="ArchiMED home">
+              <img src="/assets/images/mark.svg" alt="" width="40" height="40">
+              Archi<span>MED</span>
+            </a>
+            <p>Imaging software for healthcare professionals.</p>
+          </div>
+          <div>
+            <strong>Software</strong>
+            <a href="/archimed-suite/">ArchiMED Suite</a>
+            <a href="/3d-imaging/">3D imaging</a>
+            <a href="/technology/">Features &amp; technology</a>
+          </div>
+          <div>
+            <strong>Solutions</strong>
+            <a href="/dental-imaging/">Dental imaging</a>
+            <a href="/veterinary-imaging/">Veterinary imaging</a>
+          </div>
+          <div>
+            <strong>Learn &amp; support</strong>
+            <a href="/resources/">Resources</a>
+            <a href="/resources/#tutorials">Video tutorials</a>
+            <a href="/support/">Support</a>
+          </div>
+          <div>
+            <strong>Company</strong>
+            <a href="/about/">About us</a>
+            <a href="/contact/">Contact us</a>
+          </div>
+        </div>
+        <div class="legal">
+          <span>© Digital Imaging S.r.l.</span>
+          <a href="/privacy/">Privacy &amp; cookies</a>
+          <a href="/accessibility/">Accessibility</a>
+          <a href="/sitemap/">Sitemap</a>
+        </div>
+      </div>
+    </footer>
+  </body>
 </html>
