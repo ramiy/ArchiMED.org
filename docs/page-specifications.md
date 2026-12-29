@@ -199,7 +199,7 @@ Orient visitors with a single heading, short definition and direct next steps. K
 
 ### Choose the view you need
 
-Use divided rows to explain individual tasks and route readers to the relevant reference. Keep headings visible and give each link a meaningful label.
+Pair each task with a software screenshot and link to the relevant reference. Keep headings visible and give each link a meaningful label.
 
 **Label** Dental workflow
 
@@ -259,7 +259,7 @@ Orient visitors with a single heading, short definition and direct next steps. K
 
 ### Two veterinary workflows
 
-Use divided rows to explain individual tasks and route readers to the relevant reference. Keep headings visible and give each link a meaningful label.
+Pair each task with a software screenshot and link to the relevant reference. Keep headings visible and give each link a meaningful label.
 
 **Label** ArchiMED Suite Vet
 
@@ -315,7 +315,7 @@ Orient visitors with a single heading, short definition and direct next steps. K
 
 ### One study, linked views
 
-Explain how views relate using a labelled software image and three text steps. Preserve the illustrated sequence when stacked.
+Pair each of the three steps with its matching software screenshot. Preserve the sequence when stacked.
 
 **Label** Reconstruction
 
@@ -375,7 +375,7 @@ Orient visitors with a single heading, short definition and direct next steps. K
 
 ### DICOM and image exchange
 
-Use divided rows to explain individual tasks and route readers to the relevant reference. Keep headings visible and give each link a meaningful label.
+Pair each task with a software screenshot and link to the relevant reference. Keep headings visible and give each link a meaningful label.
 
 **Label** Connectivity
 
@@ -606,7 +606,7 @@ Distinguish generated scenes from software footage. Preserve source and licence 
 
 **Label** Acknowledgements
 
-- The 3D illustration is for education. The interactive geometry comes from BodyParts3D / Anatomography, © The Database Center for Life Science , adapted by OrganUI. We removed gum meshes and repacked the model for this viewer. The adapted geometry and its renders remain under CC BY-SA 2.1 Japan . The dental and veterinary scenes and the opening jaw illustration are AI-generated. Interface images and the walkthrough come from Digital Imaging’s ArchiMED tutorials.
+- The 3D illustration is for education. The interactive geometry comes from BodyParts3D / Anatomography, © The Database Center for Life Science , adapted by OrganUI. We removed gum meshes and repacked the model for this viewer. The adapted geometry and its renders remain under CC BY-SA 2.1 Japan . The dental and veterinary scenes and the opening jaw illustration are AI-generated. Software screenshots and the walkthrough come from Digital Imaging’s ArchiMED tutorials and Suite 5 manual. Some tutorials show earlier versions of the interface.
 
 **Links** BodyParts3D / Anatomography, © The Database Center for Life Science (https) · CC BY-SA 2.1 Japan (https)
 

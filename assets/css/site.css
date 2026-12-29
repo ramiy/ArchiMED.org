@@ -785,23 +785,26 @@ th {
   width: 32%;
   padding-left: 0;
 }
-.showcase,
 .specialties {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 24px;
 }
-.showcase {
-  grid-template-columns: 56% 1fr;
+.showcase article {
+  grid-template-columns: 45% 50%;
   align-items: center;
   gap: 5%;
 }
 .showcase img {
+  width: 100%;
+}
+.showcase img,
+.step-img {
   border-radius: 12px;
-  box-shadow: 0 20px 60px #153e6222;
+  box-shadow: 0 10px 28px #153e621a;
 }
 .showcase p {
-  margin: 0.45rem 0 1.4rem;
+  margin-top: 0.6rem;
 }
 .specialties a {
   isolation: isolate;
@@ -933,16 +936,10 @@ th {
 }
 .step-img {
   width: 55%;
-  height: 100%;
-  object-fit: contain;
-  border-radius: var(--radius);
-  background: #101e32;
   position: absolute;
   right: 0;
-  top: 0;
-}
-.steps details:first-child img {
-  object-fit: cover;
+  inset-block: 0;
+  margin-block: auto;
 }
 .section details[open] img {
   animation: appear 0.48s ease both;
@@ -1294,7 +1291,6 @@ video {
   }
   .stage,
   .intro-grid.illustrated,
-  .showcase,
   .specialties {
     grid-template-columns: 100%;
     gap: 2.5rem;
@@ -1404,7 +1400,6 @@ video {
   .step-img {
     position: static;
     width: 100%;
-    height: auto;
     margin-bottom: 20px;
   }
   .intro > .wrap {
@@ -1420,6 +1415,9 @@ video {
   }
   .intro-grid > :first-child {
     margin: 0;
+  }
+  .showcase article {
+    gap: 1.25rem;
   }
   .showcase img {
     border-radius: 8px;
@@ -1560,7 +1558,7 @@ video {
   h2 { font-size: 2rem; }
   h3 { font-size: 1.25rem; }
   @media (max-width: 900px) {
-    .stage, .intro-grid.illustrated, .rows article, .showcase, .specialties,
+    .stage, .intro-grid.illustrated, .rows article, .specialties,
     .quick, .lessons ul, .manuals article, .footlinks, .specs .wrap { grid-template-columns: 100%; gap: 1rem; }
     .columns .wrap { display: block; }
     .stage { padding-bottom: 7rem; }
