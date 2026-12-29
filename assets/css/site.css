@@ -1018,6 +1018,7 @@ footer {
   color: var(--cyan);
 }
 .legal {
+  position: relative;
   flex-wrap: wrap;
   gap: 1rem 2rem;
   margin-top: 4rem;
@@ -1026,6 +1027,21 @@ footer {
 }
 .legal span {
   margin-right: auto;
+}
+.legal > div {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+}
+@container (max-width: 1100px) {
+  .legal > div {
+    position: static;
+    transform: none;
+    text-align: start;
+    order: 1;
+    width: 100%;
+  }
 }
 dialog {
   width: min(90%, 980px);
