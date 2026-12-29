@@ -692,6 +692,32 @@ a.scroll:hover {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+.policy {
+  padding-block: clamp(2rem, 4cqw, 3.5rem);
+}
+.policy .wrap {
+  max-width: 78ch;
+  overflow-wrap: anywhere;
+}
+.policy h2 {
+  font-size: clamp(1.65rem, 3cqw, 2.5rem);
+  margin-bottom: 1.5rem;
+}
+.policy h3 {
+  margin-bottom: 1rem;
+}
+.policy .wrap > p:not(.eyebrow),
+.policy ul {
+  margin-bottom: 1rem;
+}
+.policy .wrap > :last-child {
+  margin-bottom: 0;
+}
+.policy ul {
+  color: var(--muted);
+  padding-left: 1.5rem;
+  line-height: 1.8;
+}
 .rows article,
 .manuals article {
   display: grid;

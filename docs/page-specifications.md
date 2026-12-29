@@ -633,38 +633,33 @@ Show three direct destinations with descriptive link text and decorative icons. 
 
 ## /privacy/
 
-- **Title** Privacy & Cookies | ArchiMED
+- **Title** Privacy Policy | ArchiMED
 - **Description** How this website handles visits, downloads, cookies and direct inquiries, with contact details for privacy requests.
-- **H1** Privacy & cookies
-- **Main actions** info@digitalimaging.it and Accessibility via footer
+- **H1** Privacy Policy
+- **Main actions** Privacy requests by email and browser cookie settings
 - **Schema** Organization, WebSite, WebPage, BreadcrumbList
 
-### Privacy & cookies
-
-Orient visitors with a single heading, short definition and direct next steps. Keep all text visible on load. Include the breadcrumb on internal pages.
+### Privacy Policy
 
 **Label** Website information
 
 **Assets** hero-privacy.webp
 
-- This notice describes visits to the ArchiMED corporate website. Questions about how a clinic handles its records should go to the clinic directly.
+The [original policy](https://archimed.org/privacy.htm) appears in full in the [page source](../privacy/index.html). Each topic has a heading and a named section. Preserve the wording and original links.
 
-### When you visit
-
-Use divided rows to explain individual tasks and route readers to the relevant reference. Keep headings visible and give each link a meaningful label.
-
-**Label** Data use
-
-- Pages and cookies
-- The pages serve local fonts, images, scripts and a video. They do not set advertising or analytics cookies. Preferences such as reduced motion come from your browser. The hosting provider may process technical request information, including IP addresses, for delivery and security.
-- Downloads and links
-- Opening a tutorial, PDF, map or other linked service sends a request to that destination. Its own privacy practices may apply.
-- Email and phone
-- Digital Imaging S.r.l. uses the contact details and information you provide to respond to your inquiry. Avoid including patient data or sensitive attachments.
-- Privacy requests
-- Contact Digital Imaging S.r.l. to ask about access, correction, deletion or retention of your correspondence. Via Vittorio Alfieri 12/A/B 10042 Nichelino (Turin), Italy
-
-**Links** info@digitalimaging.it (mailto)
+- Privacy disclaimer Terms and conditions - Privacy Policy
+- Data collected and purposes of processing
+- Method of treatment
+- Retention period
+- Optional provision of data
+- Data provided voluntarily by the user
+- Transmission of data and categories of subjects to whom personal data can be communicated
+- The data controller, managers and persons in charge
+- Rights of the interested party
+- Newsletter (MailChimp)
+- Cookies
+- Changes
+- Copyright
 
 ## /accessibility/
 
@@ -734,9 +729,9 @@ Group text links by destination. Keep links underlined and reachable by keyboard
 - Company
 - About us Contact us
 - Website
-- Privacy & cookies Accessibility Sitemap
+- Privacy Policy Accessibility Sitemap
 
-**Links** ArchiMED Suite (/archimed-suite/) · 3D imaging (/3d-imaging/) · Features & technology (/technology/) · Dental imaging (/dental-imaging/) · Veterinary imaging (/veterinary-imaging/) · Resources (/resources/) · Video tutorials (/resources/#tutorials) · Support (/support/) · About us (/about/) · Contact us (/contact/) · Privacy & cookies (/privacy/) · Accessibility (/accessibility/) · Sitemap (/sitemap/)
+**Links** ArchiMED Suite (/archimed-suite/) · 3D imaging (/3d-imaging/) · Features & technology (/technology/) · Dental imaging (/dental-imaging/) · Veterinary imaging (/veterinary-imaging/) · Resources (/resources/) · Video tutorials (/resources/#tutorials) · Support (/support/) · About us (/about/) · Contact us (/contact/) · Privacy Policy (/privacy/) · Accessibility (/accessibility/) · Sitemap (/sitemap/)
 
 ## /404.html
 

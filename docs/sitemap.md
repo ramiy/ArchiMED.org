@@ -12,7 +12,7 @@
 | Support | support/index.html | https://www.archimed.org/support/ |
 | About us | about/index.html | https://www.archimed.org/about/ |
 | Contact us | contact/index.html | https://www.archimed.org/contact/ |
-| Privacy & cookies | privacy/index.html | https://www.archimed.org/privacy/ |
+| Privacy Policy | privacy/index.html | https://www.archimed.org/privacy/ |
 | Accessibility | accessibility/index.html | https://www.archimed.org/accessibility/ |
 | Sitemap | sitemap/index.html | https://www.archimed.org/sitemap/ |
 | Page unavailable | 404.html | https://www.archimed.org/404.html |
